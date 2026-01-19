@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bli kjent med teamet bak BBMedia. Vi er et webdesignbyrå i Oslo som hjelper bedrifter med moderne nettsider.">
+    <title>Om oss | BBMedia</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="index.html" class="logo">
+            <span class="logo__text">BBMedia</span>
+        </a>
+
+        <nav class="nav" id="nav">
+            <a href="index.html">Hjem</a>
+            <a href="tjenester.html">Tjenester</a>
+            <a href="innsikt.html">Kunnskap</a>
+            <a href="om-oss.html" class="active">Om oss</a>
+        </nav>
+
+        <a href="index.html#kontakt" class="header-cta">Ta kontakt</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Åpne meny">
+            <span class="menu-toggle__bar"></span>
+            <span class="menu-toggle__bar"></span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu__nav">
+            <a href="index.html" class="mobile-menu__link">Hjem</a>
+            <a href="index.html#tjenester" class="mobile-menu__link">Tjenester</a>
+            <a href="index.html#portfolio" class="mobile-menu__link">Portfolio</a>
+            <a href="innsikt.html" class="mobile-menu__link">Kunnskap</a>
+            <a href="om-oss.html" class="mobile-menu__link active">Om oss</a>
+            <a href="index.html#kontakt" class="mobile-menu__cta">Ta kontakt</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section class="about-hero-new">
+            <div class="about-hero-new__container">
+                <span class="overline">Om BBMedia</span>
+                <h1>Vi lager nettsider som faktisk <em>fungerer</em></h1>
+                <p class="about-hero-new__lead">
+                    Ikke bare pene nettsider. Nettsider som får folk til å ta kontakt,
+                    bestille time, eller kjøpe det du selger.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Vår filosofi -->
+        <section class="about-philosophy">
+            <div class="about-philosophy__container">
+                <div class="about-philosophy__image">
+                    <div class="image-placeholder">
+                        <span>Bilde kommer</span>
+                    </div>
+                </div>
+                <div class="about-philosophy__content">
+                    <h2>En nettside er ikke et mål. Den er et verktøy.</h2>
+                    <p>
+                        De fleste byråer fokuserer på hvordan nettsiden ser ut.
+                        Vi fokuserer på hva den gjør for bedriften din.
+                    </p>
+                    <ul class="about-philosophy__list">
+                        <li>
+                            <strong>Før:</strong> "Vi trenger en ny nettside"
+                        </li>
+                        <li>
+                            <strong>Etter:</strong> "Vi trenger 10 nye kunder i måneden"
+                        </li>
+                    </ul>
+                    <p>
+                        Det er forskjellen. Vi starter alltid med målet ditt,
+                        og jobber bakover derfra.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Møt teamet -->
+        <section class="about-team-new">
+            <div class="about-team-new__container">
+                <div class="about-team-new__header">
+                    <h2>Personen bak</h2>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-member__image">
+                        <div class="image-placeholder image-placeholder--round">
+                            <span>Bilde</span>
+                        </div>
+                    </div>
+                    <div class="team-member__content">
+                        <h3>Birger Bratli</h3>
+                        <span class="team-member__role">Grunnlegger</span>
+                        <p>
+                            Jeg har sett for mange bedrifter betale 50.000 kr for nettsider
+                            som aldri genererte en eneste henvendelse. Det ville jeg endre på.
+                        </p>
+                        <p>
+                            Nå bruker jeg det jeg har lært om psykologi og brukeratferd
+                            til å lage nettsider som faktisk gir resultater – ikke bare
+                            ser bra ut i en portfolio.
+                        </p>
+                        <div class="team-member__contact">
+                            <a href="mailto:birbra.bb@gmail.com" class="team-member__link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                                Si hei
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Hvorfor velge oss -->
+        <section class="about-why">
+            <div class="about-why__container">
+                <div class="about-why__header">
+                    <h2>Hvorfor velge oss?</h2>
+                    <p>Det er mange webdesignere der ute. Her er hvorfor vi er annerledes.</p>
+                </div>
+
+                <div class="about-why__cards">
+                    <div class="why-card">
+                        <div class="why-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3>Ingen risiko</h3>
+                        <p>
+                            Du ser designet før du betaler en krone.
+                            Du tester i 30 dager før du bestemmer deg.
+                            Vi tar all risikoen.
+                        </p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <h3>Rask levering</h3>
+                        <p>
+                            Designforslag på 48 timer. Ferdig nettside på 2 uker.
+                            Ikke måneder med møter og utsettelser.
+                        </p>
+                    </div>
+
+                    <div class="why-card">
+                        <div class="why-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a8 8 0 0 1 8 8c0 5.4-3.35 9.5-8 14-4.65-4.5-8-8.6-8-14a8 8 0 0 1 8-8z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <h3>Fokus på resultater</h3>
+                        <p>
+                            Vi måler suksess i henvendelser og salg – ikke i hvor
+                            mange priser vi vinner. Din vekst er vår målestokk.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Våre verdier -->
+        <section class="about-values">
+            <div class="about-values__container">
+                <div class="about-values__header">
+                    <span class="about-values__eyebrow">Våre verdier</span>
+                    <h2>Hva vi står for</h2>
+                </div>
+
+                <div class="about-values__grid">
+                    <div class="value-card">
+                        <div class="value-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="M9 12l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <h3>Ærlighet fremfor salg</h3>
+                        <p>Hvis du ikke trenger en ny nettside, sier vi det. Vi vil heller miste et salg enn å selge noe du ikke trenger.</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </div>
+                        <h3>Handling over prat</h3>
+                        <p>Mindre møter, mer arbeid. Du får et designforslag – ikke en PowerPoint-presentasjon.</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3>Enkelhet vinner</h3>
+                        <p>Kompliserte løsninger imponerer ingen. Vi lager det enkleste som fungerer.</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 20V10"/>
+                                <path d="M18 20V4"/>
+                                <path d="M6 20v-4"/>
+                            </svg>
+                        </div>
+                        <h3>Din suksess er vår suksess</h3>
+                        <p>Vi tjener bare penger hvis du er fornøyd. Det holder oss fokusert på det som faktisk betyr noe.</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                        </div>
+                        <h3>Ingen bullshit</h3>
+                        <p>Klare priser, klare tidsrammer, klare forventninger. Ingen skjulte kostnader eller uklare prosesser.</p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3>Kvalitet over kvantitet</h3>
+                        <p>Vi tar kun på oss prosjekter vi kan gjøre skikkelig. Bedre å levere fantastisk til få enn middelmådig til mange.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CTA Section -->
+        <section class="about-cta-new">
+            <div class="about-cta-new__container">
+                <h2>Klar til å se hva vi kan gjøre for deg?</h2>
+                <p>
+                    Send oss nettsiden din (eller fortell oss om bedriften),
+                    så lager vi et gratis designforslag. Ingen forpliktelser.
+                </p>
+                <ul class="about-cta-new__checklist">
+                    <li>Gratis designforslag innen 48 timer</li>
+                    <li>Ingen møter nødvendig</li>
+                    <li>Null risiko – du bestemmer selv om du vil gå videre</li>
+                </ul>
+                <a href="index.html#hero" class="btn btn--primary btn--large">
+                    Få et gratis designforslag
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- 8. FAQ Section -->
+        <section class="about-faq">
+            <div class="about-faq__container">
+                <div class="about-faq__header">
+                    <h2>Ofte stilte spørsmål</h2>
+                </div>
+
+                <div class="about-faq__list">
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Hva koster en nettside?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>
+                                De fleste prosjektene våre ligger mellom 15.000 og 40.000 kr,
+                                avhengig av størrelse og kompleksitet. Du får alltid en fast pris
+                                før vi starter – ingen timepriser eller overraskelser.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Hvor lang tid tar det?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>
+                                Du får et designforslag innen 48 timer. Ferdig nettside
+                                leveres typisk 2-3 uker etter godkjent design, avhengig
+                                av prosjektets størrelse.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Hva betyr 30 dagers garanti?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>
+                                Etter lansering tester du nettsiden i 30 dager.
+                                Hvis du ikke ser forbedring i henvendelser eller salg,
+                                betaler du ingenting. Vi tar risikoen fordi vi stoler
+                                på arbeidet vårt.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Trenger jeg å kunne noe teknisk?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>
+                                Nei. Vi tar oss av alt teknisk – hosting, domene,
+                                oppsett og vedlikehold. Du trenger bare å kunne
+                                svare på e-post.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            <span>Kan jeg oppdatere innholdet selv?</span>
+                            <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>
+                                Ja. Vi bygger nettsider med enkle administrasjonssystemer
+                                der du kan endre tekst og bilder selv. Vi gir deg også
+                                en kort opplæring så du kommer i gang.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo__text">BBMedia</span>
+                    </a>
+                    <p>Moderne nettsider som driver vekst for norske bedrifter.</p>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Sider</h4>
+                    <ul>
+                        <li><a href="index.html#tjenester">Tjenester</a></li>
+                        <li><a href="index.html#portfolio">Portfolio</a></li>
+                        <li><a href="innsikt.html">Kunnskap</a></li>
+                        <li><a href="om-oss.html">Om oss</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Ressurser</h4>
+                    <ul>
+                        <li><a href="ny-nettside.html">Ny nettside</a></li>
+                        <li><a href="innsikt.html">Webdesign som virker</a></li>
+                        <li><a href="personvern.html">Personvern</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__contact">
+                    <h4>Kontakt</h4>
+                    <p>
+                        <a href="mailto:birbra.bb@gmail.com">birbra.bb@gmail.com</a>
+                    </p>
+                    <p>Oslo, Norge</p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2024 BBMedia. Alle rettigheter reservert.</p>
+                <a href="personvern.html" class="footer__privacy-link">Personvern</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script>
+        // FAQ Toggle functionality
+        document.querySelectorAll('.faq-item__question').forEach(button => {
+            button.addEventListener('click', function() {
+                const faqItem = this.closest('.faq-item');
+                const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+                // Close all other FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem) {
+                        item.classList.remove('expanded');
+                        item.querySelector('.faq-item__question').setAttribute('aria-expanded', 'false');
+                    }
+                });
+
+                // Toggle current item
+                this.setAttribute('aria-expanded', !isExpanded);
+                faqItem.classList.toggle('expanded');
+            });
+        });
+
+    </script>
+</body>
+</html>

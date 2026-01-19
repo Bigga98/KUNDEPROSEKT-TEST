@@ -1,0 +1,1829 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Webdesignbyrå i Oslo. Vi designer moderne nettsider som konverterer besøkende til betalende kunder.">
+    <title>Webdesignbyrå i Oslo | Nettsider som driver vekst</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Inter:wght@400;500;600&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css?v=3">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="index.html" class="logo">
+            <span class="logo__text">BBMedia</span>
+        </a>
+
+        <nav class="nav" id="nav">
+            <a href="index.html">Hjem</a>
+            <a href="tjenester.html">Tjenester</a>
+            <a href="innsikt.html">Kunnskap</a>
+            <a href="om-oss.html">Om oss</a>
+        </nav>
+
+        <a href="#kontakt" class="header-cta">Ta kontakt</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Åpne meny">
+            <span class="menu-toggle__bar"></span>
+            <span class="menu-toggle__bar"></span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu__nav">
+            <a href="index.html" class="mobile-menu__link">Hjem</a>
+            <a href="tjenester.html" class="mobile-menu__link">Tjenester</a>
+            <a href="innsikt.html" class="mobile-menu__link">Kunnskap</a>
+            <a href="om-oss.html" class="mobile-menu__link">Om oss</a>
+            <a href="#kontakt" class="mobile-menu__cta">Ta kontakt</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__gradient-orb"></div>
+
+            <div class="hero__container">
+                <div class="hero-content">
+                    <!-- BLOKK 1: Melding -->
+                    <div class="hero-message animate-fade-up">
+                        <span class="hero-overline"><img src="images/star.png" alt="" class="hero-overline__star">Webdesignbyrå i Oslo</span>
+                        <h1 class="hero-headline">Få en moderne <span class="hero-highlight">nettside</span> i innboksen</h1>
+                        <p class="hero-subtext">Få forslaget uten kostnad – se selv før du bestemmer deg</p>
+                    </div>
+
+                    <!-- BLOKK 2: Handling -->
+                    <div class="hero-action animate-fade-up animate-delay-1">
+                        <div class="hero-form" id="hero-form">
+                            <div class="hero-input-wrapper">
+                                <svg class="hero-input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <line x1="2" y1="12" x2="22" y2="12"/>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                </svg>
+                                <input type="text" id="hero-website" placeholder="f.eks. mittfirma.no (valgfritt)" class="hero-input">
+                            </div>
+                            <div class="hero-input-wrapper">
+                                <svg class="hero-input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                                <input type="email" id="hero-email" placeholder="din@epost.no" class="hero-input">
+                            </div>
+                            <button type="button" class="hero-submit" data-open-contact-popup>
+                                Få ditt gratis forslag
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="hero-trust-badges">
+                            <span class="trust-badge">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                Fornøydhetsgaranti
+                            </span>
+                            <span class="trust-badge">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                Rimelig pris
+                            </span>
+                            <span class="trust-badge">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                Se før du betaler
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-mockup-wrapper animate-fade-in-right">
+                    <div class="hero-mockup">
+                        <div class="mockup-browser">
+                            <!-- Browser bar -->
+                            <div class="browser-bar">
+                                <div class="browser-dots">
+                                    <span class="dot dot--red"></span>
+                                    <span class="dot dot--yellow"></span>
+                                    <span class="dot dot--green"></span>
+                                </div>
+                                <div class="browser-url">
+                                    <span class="url-text" id="mockup-url"></span>
+                                    <span class="url-cursor">|</span>
+                                </div>
+                            </div>
+
+                            <!-- Website content container -->
+                            <div class="mockup-content" id="mockup-content">
+
+                                <!-- SITE 1: Kafé - Split layout med bilde -->
+                                <!-- SITE 1: Kaffebart - Profesjonell kafé mockup -->
+                                <div class="mock-site mock-site--kafe" data-site="kafe">
+                                    <nav class="kafe-nav">
+                                        <div class="kafe-nav__logo">
+                                            <span class="kafe-nav__name">Kaffebart</span>
+                                            <span class="kafe-nav__tagline">Specialty Coffee</span>
+                                        </div>
+                                        <div class="kafe-nav__menu">
+                                            <a class="kafe-nav__link">Meny</a>
+                                            <a class="kafe-nav__link">Om oss</a>
+                                            <a class="kafe-nav__link">Finn oss</a>
+                                        </div>
+                                        <a class="kafe-nav__cta">
+                                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <circle cx="12" cy="12" r="10"/>
+                                                <polyline points="12 6 12 12 16 14"/>
+                                            </svg>
+                                            Åpent nå
+                                        </a>
+                                    </nav>
+                                    <div class="kafe-hero">
+                                        <div class="kafe-hero__bg">
+                                            <img src="images/kafe-interior.png" alt="Kaffebart interiør">
+                                        </div>
+                                        <div class="kafe-hero__overlay"></div>
+                                        <div class="kafe-hero__content">
+                                            <div class="kafe-hero__badge">
+                                                <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor">
+                                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                                                </svg>
+                                                Beste specialty coffee på Grünerløkka
+                                            </div>
+                                            <h1 class="kafe-hero__headline">Kaffe med sjel</h1>
+                                            <p class="kafe-hero__subtext">Håndbrygget spesialkaffe i hjertet av Oslo. Egne bønner, ristet lokalt hver uke.</p>
+                                            <div class="kafe-hero__ctas">
+                                                <a class="kafe-hero__cta kafe-hero__cta--primary">
+                                                    Se menyen
+                                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                                                    </svg>
+                                                </a>
+                                                <a class="kafe-hero__cta kafe-hero__cta--secondary">Bestill bord</a>
+                                            </div>
+                                            <div class="kafe-hero__indicators">
+                                                <span class="kafe-indicator">
+                                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                                                    </svg>
+                                                    4.8 på Google
+                                                </span>
+                                                <span class="kafe-indicator">
+                                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                                                        <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                                                    </svg>
+                                                    Siden 2018
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="kafe-features">
+                                        <div class="kafe-feature">
+                                            <svg class="kafe-feature__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                                                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                                                <line x1="6" y1="1" x2="6" y2="4"/>
+                                                <line x1="10" y1="1" x2="10" y2="4"/>
+                                                <line x1="14" y1="1" x2="14" y2="4"/>
+                                            </svg>
+                                            <span class="kafe-feature__label">Specialty Coffee</span>
+                                        </div>
+                                        <div class="kafe-feature">
+                                            <svg class="kafe-feature__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                                                <path d="M12 2a10 10 0 0 1 10 10"/>
+                                                <circle cx="12" cy="12" r="6"/>
+                                            </svg>
+                                            <span class="kafe-feature__label">Frokost</span>
+                                        </div>
+                                        <div class="kafe-feature">
+                                            <svg class="kafe-feature__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                                <line x1="3" y1="10" x2="21" y2="10"/>
+                                            </svg>
+                                            <span class="kafe-feature__label">Events</span>
+                                        </div>
+                                        <div class="kafe-feature">
+                                            <svg class="kafe-feature__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                                <circle cx="12" cy="10" r="3"/>
+                                            </svg>
+                                            <span class="kafe-feature__label">Grünerløkka</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- SITE 2: Nordic Pure - Omega-3 nettbutikk -->
+                                <div class="mock-site mock-site--nv" data-site="nv">
+                                    <nav class="nv-nav">
+                                        <div class="nv-nav__left">
+                                            <div class="nv-nav__logo">
+                                                <div class="np-nav__icon">
+                                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                                        <circle cx="12" cy="12" r="10"/>
+                                                        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                                    </svg>
+                                                </div>
+                                                <span class="np-nav__name">Nordic Pure</span>
+                                            </div>
+                                        </div>
+                                        <div class="nv-nav__center">
+                                            <a class="nv-nav__link">Fordeler</a>
+                                            <a class="nv-nav__link">Anmeldelser</a>
+                                            <a class="nv-nav__link">Om Oss</a>
+                                        </div>
+                                        <div class="nv-nav__right">
+                                            <a class="np-nav__cta">Bestill Nå</a>
+                                        </div>
+                                    </nav>
+
+                                    <section class="np-hero">
+                                        <div class="np-hero__content">
+                                            <!-- Badge -->
+                                            <div class="np-hero__badge">
+                                                <span class="np-badge__item">
+                                                    <svg width="12" height="12" viewBox="0 0 20 20" fill="#0f4c3a">
+                                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                                    </svg>
+                                                    Bærekraftig fangst
+                                                </span>
+                                                <span class="np-badge__dot"></span>
+                                                <span class="np-badge__item">Premium Renhet</span>
+                                            </div>
+
+                                            <!-- Headline -->
+                                            <h1 class="np-hero__headline">
+                                                Ren velvære fra<br><span class="np-hero__headline-accent">den grønne natur.</span>
+                                            </h1>
+
+                                            <!-- Subtext -->
+                                            <p class="np-hero__subtext">
+                                                Vår prisvinnende Omega-3 er utviklet med tanke på fremtiden. Mer energi, bedre fokus og et sterkere hjerte – helt naturlig.
+                                            </p>
+
+                                            <!-- CTA + Social Proof -->
+                                            <div class="np-hero__ctas">
+                                                <a class="np-cta np-cta--primary">
+                                                    Prøv Nordic Pure
+                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                                                    </svg>
+                                                </a>
+
+                                                <!-- Avatar Stack -->
+                                                <div class="np-social-proof">
+                                                    <div class="np-avatars">
+                                                        <img class="np-avatar" src="https://i.pravatar.cc/150?u=11" alt="Kunde">
+                                                        <img class="np-avatar" src="https://i.pravatar.cc/150?u=12" alt="Kunde">
+                                                        <img class="np-avatar" src="https://i.pravatar.cc/150?u=13" alt="Kunde">
+                                                    </div>
+                                                    <div class="np-rating">
+                                                        <div class="np-stars">
+                                                            <svg width="8" height="8" viewBox="0 0 20 20" fill="#facc15"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                            <svg width="8" height="8" viewBox="0 0 20 20" fill="#facc15"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                            <svg width="8" height="8" viewBox="0 0 20 20" fill="#facc15"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                            <svg width="8" height="8" viewBox="0 0 20 20" fill="#facc15"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                            <svg width="8" height="8" viewBox="0 0 20 20" fill="#facc15"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                                        </div>
+                                                        <span class="np-rating__text">5.0 / 5 (50K+ kunder)</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Right - Product Image -->
+                                        <div class="np-hero__product">
+                                            <img src="images/omega3-bottle.png" alt="Nordic Pure Omega-3 flaske" class="np-product-image">
+                                        </div>
+                                    </section>
+
+                                    <!-- Trust Badges -->
+                                    <div class="np-trust-bar">
+                                        <span class="np-trust-badge"><span class="np-check">✓</span> GMP Sertifisert</span>
+                                        <span class="np-trust-badge"><span class="np-check">✓</span> Fri for miljøgifter</span>
+                                        <span class="np-trust-badge"><span class="np-check">✓</span> MSC Bærekraftig</span>
+                                        <span class="np-trust-badge"><span class="np-check">✓</span> Norsk produksjon</span>
+                                        <span class="np-trust-badge"><span class="np-check">✓</span> Lab-testet</span>
+                                    </div>
+                                </div>
+
+                                <!-- SITE 3: Oslo Elektriker - Profesjonell elektrikerbedrift -->
+                                <div class="mock-site mock-site--electrician" data-site="elektriker">
+                                    <nav class="elec-nav">
+                                        <div class="elec-nav__left">
+                                            <span class="elec-nav__logo">Oslo Elektriker</span>
+                                            <span class="elec-nav__badge">
+                                                <span class="elec-nav__badge-dot"></span>
+                                                Ledig nå
+                                            </span>
+                                        </div>
+                                        <div class="elec-nav__center">
+                                            <a class="elec-nav__link">Tjenester</a>
+                                            <a class="elec-nav__link">Priser</a>
+                                            <a class="elec-nav__link">Om oss</a>
+                                        </div>
+                                        <div class="elec-nav__right">
+                                            <a class="elec-nav__cta">
+                                                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                                </svg>
+                                                22 33 44 55
+                                            </a>
+                                        </div>
+                                    </nav>
+
+                                    <section class="elec-hero">
+                                        <div class="elec-hero__content">
+                                            <div class="elec-hero__emergency">
+                                                <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                                </svg>
+                                                24/7 Vakttelefon
+                                            </div>
+                                            <h1 class="elec-hero__headline">Elektriker i Oslo<br><span class="elec-hero__headline-accent">– raskt og trygt</span></h1>
+                                            <p class="elec-hero__subtext">Autoriserte fagfolk med fast pris. Ingen overraskelser på fakturaen.</p>
+                                            <div class="elec-hero__trust-points">
+                                                <span class="elec-trust-point">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3">
+                                                        <polyline points="20 6 9 17 4 12"/>
+                                                    </svg>
+                                                    Autorisert
+                                                </span>
+                                                <span class="elec-trust-point">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3">
+                                                        <polyline points="20 6 9 17 4 12"/>
+                                                    </svg>
+                                                    Fast pris
+                                                </span>
+                                                <span class="elec-trust-point">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3">
+                                                        <polyline points="20 6 9 17 4 12"/>
+                                                    </svg>
+                                                    Samme dag
+                                                </span>
+                                            </div>
+                                            <div class="elec-hero__ctas">
+                                                <a class="elec-cta elec-cta--primary">
+                                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                                        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                                    </svg>
+                                                    Ring oss nå
+                                                </a>
+                                                <a class="elec-cta elec-cta--secondary">
+                                                    Få pristilbud
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                                                    </svg>
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="elec-hero__visual">
+                                            <div class="elec-hero__image-wrapper">
+                                                <div class="elec-hero__image">
+                                                    <img src="images/elektriker-arbeid.png" alt="Elektriker i arbeid">
+                                                </div>
+                                                <div class="elec-hero__rating-card">
+                                                    <div class="elec-rating__stars">
+                                                        <svg width="10" height="10" viewBox="0 0 24 24" fill="#FBBF24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                        <svg width="10" height="10" viewBox="0 0 24 24" fill="#FBBF24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                        <svg width="10" height="10" viewBox="0 0 24 24" fill="#FBBF24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                        <svg width="10" height="10" viewBox="0 0 24 24" fill="#FBBF24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                        <svg width="10" height="10" viewBox="0 0 24 24" fill="#FBBF24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                    </div>
+                                                    <div class="elec-rating__info">
+                                                        <span class="elec-rating__score">4.9</span>
+                                                        <span class="elec-rating__count">127 anmeldelser</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </section>
+
+                                    <div class="elec-stats">
+                                        <div class="elec-stat">
+                                            <span class="elec-stat__number">2,400+</span>
+                                            <span class="elec-stat__label">Oppdrag utført</span>
+                                        </div>
+                                        <div class="elec-stat__divider"></div>
+                                        <div class="elec-stat">
+                                            <span class="elec-stat__number">15 år</span>
+                                            <span class="elec-stat__label">Erfaring i Oslo</span>
+                                        </div>
+                                        <div class="elec-stat__divider"></div>
+                                        <div class="elec-stat">
+                                            <span class="elec-stat__number">45 min</span>
+                                            <span class="elec-stat__label">Gj.snitt responstid</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="elec-services">
+                                        <div class="elec-services__grid">
+                                            <div class="elec-service-card">
+                                                <div class="elec-service-card__icon">
+                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                                    </svg>
+                                                </div>
+                                                <span class="elec-service-card__name">Feilsøking</span>
+                                            </div>
+                                            <div class="elec-service-card">
+                                                <div class="elec-service-card__icon">
+                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <rect x="2" y="7" width="20" height="14" rx="2"/>
+                                                        <path d="M16 7V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v3"/>
+                                                    </svg>
+                                                </div>
+                                                <span class="elec-service-card__name">Sikringsskap</span>
+                                            </div>
+                                            <div class="elec-service-card">
+                                                <div class="elec-service-card__icon">
+                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <circle cx="12" cy="12" r="5"/>
+                                                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                                                    </svg>
+                                                </div>
+                                                <span class="elec-service-card__name">Belysning</span>
+                                            </div>
+                                            <div class="elec-service-card">
+                                                <div class="elec-service-card__icon">
+                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <rect x="4" y="4" width="16" height="16" rx="2"/>
+                                                        <rect x="9" y="9" width="6" height="6"/>
+                                                    </svg>
+                                                </div>
+                                                <span class="elec-service-card__name">Stikkontakt</span>
+                                            </div>
+                                            <div class="elec-service-card elec-service-card--urgent">
+                                                <div class="elec-service-card__icon">
+                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                                                        <line x1="12" y1="9" x2="12" y2="13"/>
+                                                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                                    </svg>
+                                                </div>
+                                                <span class="elec-service-card__name">Akutt 24/7</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="elec-why">
+                                        <div class="elec-why__item">
+                                            <div class="elec-why__icon">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                                    <polyline points="9 12 11 14 15 10"/>
+                                                </svg>
+                                            </div>
+                                            <div class="elec-why__content">
+                                                <h4 class="elec-why__title">Autorisert</h4>
+                                                <p class="elec-why__desc">Full garanti</p>
+                                            </div>
+                                        </div>
+                                        <div class="elec-why__item">
+                                            <div class="elec-why__icon">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                                    <path d="M7 15h0M2 9h20"/>
+                                                </svg>
+                                            </div>
+                                            <div class="elec-why__content">
+                                                <h4 class="elec-why__title">Fast pris</h4>
+                                                <p class="elec-why__desc">Skriftlig tilbud</p>
+                                            </div>
+                                        </div>
+                                        <div class="elec-why__item">
+                                            <div class="elec-why__icon">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <circle cx="12" cy="12" r="10"/>
+                                                    <polyline points="12 6 12 12 16 14"/>
+                                                </svg>
+                                            </div>
+                                            <div class="elec-why__content">
+                                                <h4 class="elec-why__title">Rask respons</h4>
+                                                <p class="elec-why__desc">24/7 vakttelefon</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- SITE 3: Frisør - Realistisk salong-design -->
+                                <div class="mock-site mock-site--salon" data-site="frisor">
+                                    <nav class="salon-nav">
+                                        <div class="salon-nav__logo">Salong Emma</div>
+                                        <div class="salon-nav__menu">
+                                            <a class="salon-nav__link">Tjenester</a>
+                                            <a class="salon-nav__link">Priser</a>
+                                            <a class="salon-nav__link">Om oss</a>
+                                            <a class="salon-nav__link">Kontakt</a>
+                                        </div>
+                                        <a class="salon-nav__cta">
+                                            Book time
+                                            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                                            </svg>
+                                        </a>
+                                    </nav>
+                                    <section class="salon-hero">
+                                        <div class="salon-hero__content">
+                                            <span class="salon-hero__overline">Fris&oslash;rsalong i Oslo sentrum</span>
+                                            <h1 class="salon-hero__headline">Din fris&oslash;r i<br>sentrum</h1>
+                                            <p class="salon-hero__subtext">Klipp, farge og styling i hjertet av Oslo. Vi skaper looks som passer din stil.</p>
+                                            <div class="salon-hero__ctas">
+                                                <a class="salon-cta salon-cta--primary">
+                                                    Book din time
+                                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                                                    </svg>
+                                                </a>
+                                                <a class="salon-cta salon-cta--secondary">Se priser</a>
+                                            </div>
+                                            <div class="salon-hero__trust">
+                                                <span class="salon-trust-point">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                                        <polyline points="20 6 9 17 4 12"/>
+                                                    </svg>
+                                                    Online booking
+                                                </span>
+                                                <span class="salon-trust-point">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                                        <polyline points="20 6 9 17 4 12"/>
+                                                    </svg>
+                                                    Gratis konsultasjon
+                                                </span>
+                                                <span class="salon-trust-point">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                                        <polyline points="20 6 9 17 4 12"/>
+                                                    </svg>
+                                                    Sentralt
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <div class="salon-hero__image">
+                                            <div class="salon-hero__image-placeholder">
+                                                <img src="images/salong-emma.jpg" alt="Fris&oslash;r i arbeid">
+                                                <div class="salon-hero__rating">
+                                                    <div class="salon-rating__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                                                    <div class="salon-rating__text">4.9 <span>(127)</span></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </section>
+                                    <div class="salon-trust-bar">
+                                        <div class="salon-trust-bar__item">
+                                            <span class="salon-trust-bar__number">10+</span>
+                                            <span class="salon-trust-bar__text">års erfaring</span>
+                                        </div>
+                                        <div class="salon-trust-bar__divider"></div>
+                                        <div class="salon-trust-bar__item">
+                                            <span class="salon-trust-bar__number">500+</span>
+                                            <span class="salon-trust-bar__text">fornøyde kunder</span>
+                                        </div>
+                                        <div class="salon-trust-bar__divider"></div>
+                                        <div class="salon-trust-bar__item">
+                                            <span class="salon-trust-bar__text">Sentrum</span>
+                                        </div>
+                                    </div>
+                                    <div class="salon-services">
+                                        <div class="salon-service-card">
+                                            <div class="salon-service-card__icon-wrapper">
+                                                <svg class="salon-service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <path d="M6.5 6.5c1.5 1.5 2.5 3.5 3 5.5m0 0c.5-2 1.5-4 3-5.5M9.5 12v8M4 20h11M14.5 2c0 2.5-1 5-4 8"/>
+                                                </svg>
+                                            </div>
+                                            <span class="salon-service-card__title">Klipp</span>
+                                            <span class="salon-service-card__price">fra 590,-</span>
+                                        </div>
+                                        <div class="salon-service-card">
+                                            <div class="salon-service-card__icon-wrapper">
+                                                <svg class="salon-service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <path d="M18.37 2.63L14 7l-1.59-1.59a2 2 0 00-2.82 0L8 7l9 9 1.59-1.59a2 2 0 000-2.82L17 10l4.37-4.37a2.12 2.12 0 10-3-3zM9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-10"/>
+                                                </svg>
+                                            </div>
+                                            <span class="salon-service-card__title">Farge</span>
+                                            <span class="salon-service-card__price">fra 1290,-</span>
+                                        </div>
+                                        <div class="salon-service-card">
+                                            <div class="salon-service-card__icon-wrapper">
+                                                <svg class="salon-service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <path d="M12 2v6m0 0c-2 0-4 2-4 4v10h8V12c0-2-2-4-4-4zm-4 4H5m14 0h-3m-7 8h6"/>
+                                                </svg>
+                                            </div>
+                                            <span class="salon-service-card__title">Styling</span>
+                                            <span class="salon-service-card__price">fra 450,-</span>
+                                        </div>
+                                        <div class="salon-service-card">
+                                            <div class="salon-service-card__icon-wrapper">
+                                                <svg class="salon-service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/>
+                                                </svg>
+                                            </div>
+                                            <span class="salon-service-card__title">Behandling</span>
+                                            <span class="salon-service-card__price">fra 390,-</span>
+                                        </div>
+                                    </div>
+                                    <div class="salon-contact-bar">
+                                        <div class="salon-contact-bar__item">
+                                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                            </svg>
+                                            <span>Storgata 23, Oslo</span>
+                                        </div>
+                                        <div class="salon-contact-bar__divider"></div>
+                                        <div class="salon-contact-bar__item">
+                                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                            </svg>
+                                            <span>22 33 44 55</span>
+                                        </div>
+                                        <div class="salon-contact-bar__divider"></div>
+                                        <div class="salon-contact-bar__item">
+                                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                                <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                                            </svg>
+                                            <span>Man–Lør 10–19</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- SITE 5: Nordisk Malerservice - Profesjonell mockup -->
+                                <div class="mock-site mock-site--nms" data-site="nms">
+                                    <nav class="nms-nav">
+                                        <div class="nms-nav__logo">
+                                            <span class="nms-nav__name">Nordisk Malerservice</span>
+                                            <span class="nms-nav__tagline">Malermester i Romerike</span>
+                                        </div>
+                                        <div class="nms-nav__menu">
+                                            <a class="nms-nav__link">Tjenester</a>
+                                            <a class="nms-nav__link">Referanser</a>
+                                            <a class="nms-nav__link">Om oss</a>
+                                        </div>
+                                        <a class="nms-nav__cta">
+                                            <svg class="nms-nav__phone-icon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+                                            </svg>
+                                            Ring 941 73 735
+                                        </a>
+                                    </nav>
+                                    <div class="nms-hero">
+                                        <div class="nms-hero__bg">
+                                            <img src="images/maler-i-arbeid.jpg" alt="Maler i arbeid">
+                                        </div>
+                                        <div class="nms-hero__overlay"></div>
+                                        <div class="nms-hero__content">
+                                            <div class="nms-hero__trust-badge">
+                                                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                                    <polyline points="20 6 9 17 4 12"/>
+                                                </svg>
+                                                Malermesterbedrift siden 2004
+                                            </div>
+                                            <span class="nms-hero__overline">Profesjonelle malertjenester på Romerike</span>
+                                            <h1 class="nms-hero__headline">Malermester du kan stole på</h1>
+                                            <p class="nms-hero__subtext">Innvendig og utvendig maling med 20 års erfaring. Fastpris uten overraskelser – alltid skriftlig tilbud før oppstart.</p>
+                                            <div class="nms-hero__ctas">
+                                                <a class="nms-hero__cta nms-hero__cta--primary">
+                                                    Få gratis befaring
+                                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                                                    </svg>
+                                                </a>
+                                                <a class="nms-hero__cta nms-hero__cta--secondary">Se våre referanser</a>
+                                            </div>
+                                            <div class="nms-hero__indicators">
+                                                <span class="nms-indicator">
+                                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                                                    </svg>
+                                                    4.9 på Google (47)
+                                                </span>
+                                                <span class="nms-indicator">
+                                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                                        <polyline points="9 22 9 12 15 12 15 22"/>
+                                                    </svg>
+                                                    500+ prosjekter
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nms-services">
+                                        <div class="nms-service">
+                                            <svg class="nms-service__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                                                <path d="M2 2l7.586 7.586"/>
+                                                <circle cx="11" cy="11" r="2"/>
+                                            </svg>
+                                            <span class="nms-service__label">Innvendig</span>
+                                        </div>
+                                        <div class="nms-service">
+                                            <svg class="nms-service__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                                <polyline points="9 22 9 12 15 12 15 22"/>
+                                            </svg>
+                                            <span class="nms-service__label">Fasade</span>
+                                        </div>
+                                        <div class="nms-service">
+                                            <svg class="nms-service__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                                <line x1="3" y1="9" x2="21" y2="9"/>
+                                                <line x1="9" y1="21" x2="9" y2="9"/>
+                                            </svg>
+                                            <span class="nms-service__label">Tapetsering</span>
+                                        </div>
+                                        <div class="nms-service">
+                                            <svg class="nms-service__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                                            </svg>
+                                            <span class="nms-service__label">Sparkling</span>
+                                        </div>
+                                    </div>
+                                    <div class="nms-why">
+                                        <div class="nms-why__item">
+                                            <div class="nms-why__icon">
+                                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e3a5f" stroke-width="2">
+                                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                                    <path d="M9 12l2 2 4-4"/>
+                                                </svg>
+                                            </div>
+                                            <div class="nms-why__content">
+                                                <h4 class="nms-why__title">Autorisert malermester</h4>
+                                                <p class="nms-why__text">Godkjent mesterbrev og garanti</p>
+                                            </div>
+                                        </div>
+                                        <div class="nms-why__item">
+                                            <div class="nms-why__icon">
+                                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e3a5f" stroke-width="2">
+                                                    <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                                    <path d="M8 21h8M12 17v4"/>
+                                                </svg>
+                                            </div>
+                                            <div class="nms-why__content">
+                                                <h4 class="nms-why__title">Fastpris alltid</h4>
+                                                <p class="nms-why__text">Skriftlig tilbud før oppstart</p>
+                                            </div>
+                                        </div>
+                                        <div class="nms-why__item">
+                                            <div class="nms-why__icon">
+                                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e3a5f" stroke-width="2">
+                                                    <circle cx="12" cy="12" r="10"/>
+                                                    <path d="M12 6v6l4 2"/>
+                                                </svg>
+                                            </div>
+                                            <div class="nms-why__content">
+                                                <h4 class="nms-why__title">Ryddig og punktlig</h4>
+                                                <p class="nms-why__text">Vi rydder etter oss hver dag</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tjenester -->
+        <section class="section section--alt section--waves" id="tjenester">
+            <!-- Parallax wave background -->
+            <div class="waves-bg" data-parallax="0.3">
+                <svg class="waves-svg" viewBox="0 0 1440 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Wave 1 - øverst -->
+                    <path class="wave wave--1" d="M0,150 C200,100 400,200 600,150 C800,100 1000,200 1200,150 C1300,125 1380,175 1440,150 L1440,0 L0,0 Z" />
+                    <!-- Wave 2 - midten -->
+                    <path class="wave wave--2" d="M0,300 C150,350 350,250 550,300 C750,350 950,250 1150,300 C1300,340 1400,280 1440,300 L1440,600 L0,600 Z" />
+                    <!-- Wave 3 - diagonal kurve -->
+                    <path class="wave wave--3" d="M-100,100 Q400,400 900,200 Q1200,100 1540,350" />
+                    <!-- Wave 4 - motsatt diagonal -->
+                    <path class="wave wave--4" d="M-50,450 Q300,200 700,350 Q1100,500 1490,250" />
+                </svg>
+            </div>
+            <div class="container">
+                <header class="section-header">
+                    <a href="tjenester.html" class="section-overline section-overline--link">Tjenester</a>
+                    <h2>Slik hjelper vi deg</h2>
+                    <p class="section-subtitle">Fra første skisse til ferdig nettside - vi tar oss av alt.</p>
+                </header>
+
+                <div class="services-grid services-grid--four">
+                    <article class="service-card service-card--minimal">
+                        <div class="service-card__icon-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M3 9h18M9 21V9"/>
+                            </svg>
+                        </div>
+                        <h3>Ny nettside</h3>
+                        <p>Trenger du en helt ny nettside? Vi designer og utvikler moderne, raske nettsider som gjør inntrykk og konverterer besøkende til betalende kunder. Alt fra enkle bedriftssider til avanserte løsninger.</p>
+                    </article>
+
+                    <article class="service-card service-card--minimal">
+                        <div class="service-card__icon-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 4v6h-6"/>
+                                <path d="M1 20v-6h6"/>
+                                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+                            </svg>
+                        </div>
+                        <h3>Rebuilding</h3>
+                        <p>Har du en eksisterende nettside som trenger et løft? Vi bygger den opp på nytt med moderne design, raskere lastetid og bedre brukeropplevelse. Du beholder det som fungerer, vi fikser resten.</p>
+                    </article>
+
+                    <article class="service-card service-card--minimal">
+                        <div class="service-card__icon-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="M9 12l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <h3>Serviceavtale</h3>
+                        <p>La oss ta vare på nettsiden din med løpende oppdateringer, sikkerhetskopier og teknisk support. Du slipper å tenke på det tekniske, og kan fokusere på det du gjør best - drive bedriften.</p>
+                    </article>
+
+                    <article class="service-card service-card--minimal">
+                        <div class="service-card__icon-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                                <path d="M11 8v6M8 11h6"/>
+                            </svg>
+                        </div>
+                        <h3>SEO-optimalisering</h3>
+                        <p>Vi sørger for at nettsiden din blir funnet på Google. Teknisk SEO, hastighetsoptimalisering og strukturert innhold som hjelper deg å klatre i søkeresultatene og nå flere potensielle kunder.</p>
+                    </article>
+                </div>
+
+                <div class="section-cta">
+                    <a href="tjenester.html" class="section-cta__link">
+                        Se alle tjenester
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slik fungerer det -->
+        <section class="process-flow" id="prosess">
+            <div class="process-flow__container">
+                <div class="process-flow__header">
+                    <span class="section-overline">Slik fungerer det</span>
+                    <h2>Fra forespørsel til ferdig nettside</h2>
+                    <p>En enkel prosess der du har full kontroll – og ikke betaler før du er fornøyd.</p>
+                </div>
+
+                <div class="process-flow__steps">
+                    <!-- Steg 1 - Venstre -->
+                    <div class="process-flow__row process-flow__row--left">
+                        <div class="process-flow__card" data-step="1">
+                            <div class="process-flow__card-header">
+                                <div class="process-flow__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M22 2L11 13"/>
+                                        <path d="M22 2L15 22L11 13L2 9L22 2Z"/>
+                                    </svg>
+                                </div>
+                                <span class="process-flow__number">01</span>
+                            </div>
+                            <h3>Send inn nettsiden din</h3>
+                            <p>Legg inn URL-en og e-postadressen din. Vi analyserer siden din og identifiserer konkrete forbedringsmuligheter – helt gratis og uforpliktende.</p>
+                            <button type="button" class="process-flow__cta" data-open-contact-popup>Start her →</button>
+                        </div>
+                    </div>
+
+                    <!-- Steg 2 - Høyre -->
+                    <div class="process-flow__row process-flow__row--right">
+                        <div class="process-flow__card" data-step="2">
+                            <div class="process-flow__card-header">
+                                <div class="process-flow__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                                    </svg>
+                                </div>
+                                <span class="process-flow__number">02</span>
+                            </div>
+                            <h3>Fungerende demo + SEO-analyse i innboksen</h3>
+                            <p>Du får en lenke til en ferdig prototype du kan klikke deg rundt i – ikke bare en skisse. I tillegg mottar du en SEO-rapport som viser hvordan siden din presterer i dag.</p>
+                            <ul class="process-flow__checklist">
+                                <li><span class="checkmark">✓</span> Klikkbar demo-nettside</li>
+                                <li><span class="checkmark">✓</span> SEO-analyse av eksisterende side</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Steg 3 - Venstre -->
+                    <div class="process-flow__row process-flow__row--left">
+                        <div class="process-flow__card" data-step="3">
+                            <div class="process-flow__card-header">
+                                <div class="process-flow__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <line x1="4" y1="21" x2="4" y2="14"/>
+                                        <line x1="4" y1="10" x2="4" y2="3"/>
+                                        <line x1="12" y1="21" x2="12" y2="12"/>
+                                        <line x1="12" y1="8" x2="12" y2="3"/>
+                                        <line x1="20" y1="21" x2="20" y2="16"/>
+                                        <line x1="20" y1="12" x2="20" y2="3"/>
+                                        <line x1="1" y1="14" x2="7" y2="14"/>
+                                        <line x1="9" y1="8" x2="15" y2="8"/>
+                                        <line x1="17" y1="16" x2="23" y2="16"/>
+                                    </svg>
+                                </div>
+                                <span class="process-flow__number">03</span>
+                            </div>
+                            <h3>Vi justerer til du er fornøyd</h3>
+                            <p>Du gir tilbakemelding, vi justerer. Denne prosessen gjentas til du er 100% fornøyd – uten ekstra kostnad.</p>
+                        </div>
+                    </div>
+
+                    <!-- Steg 4 - Høyre -->
+                    <div class="process-flow__row process-flow__row--right process-flow__row--last">
+                        <div class="process-flow__card" data-step="4">
+                            <div class="process-flow__card-header">
+                                <div class="process-flow__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                        <polyline points="9 12 11 14 15 10"/>
+                                    </svg>
+                                </div>
+                                <span class="process-flow__number">04</span>
+                            </div>
+                            <h3>Alt klart – betal kun når du er fornøyd</h3>
+                            <p>Vi håndterer alt det tekniske: domene, hosting, e-post og lansering. Du betaler først når nettsiden er live og fungerer akkurat som avtalt.</p>
+                            <ul class="process-flow__checklist">
+                                <li><span class="checkmark">✓</span> Full implementering inkludert</li>
+                                <li><span class="checkmark">✓</span> 60 dagers gratis support etter lansering</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- L-formede linjer (absolutt posisjonert) -->
+                    <div class="process-flow__connectors" aria-hidden="true">
+                        <svg class="process-flow__connector process-flow__connector--1" preserveAspectRatio="none"></svg>
+                        <svg class="process-flow__connector process-flow__connector--2" preserveAspectRatio="none"></svg>
+                        <svg class="process-flow__connector process-flow__connector--3" preserveAspectRatio="none"></svg>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+            // Tegn L-formede linjer mellom prosess-boksene
+            function drawProcessConnectors() {
+                const container = document.querySelector('.process-flow__steps');
+                if (!container) return;
+
+                const cards = container.querySelectorAll('.process-flow__card');
+                const connectors = container.querySelectorAll('.process-flow__connector');
+
+                if (cards.length < 4 || connectors.length < 3) return;
+                if (window.innerWidth <= 900) {
+                    connectors.forEach(c => c.innerHTML = '');
+                    return;
+                }
+
+                const containerRect = container.getBoundingClientRect();
+
+                // Linje 1: Boks 1 (venstre) → Boks 2 (høyre)
+                drawLConnector(connectors[0], cards[0], cards[1], 'right-down', containerRect);
+
+                // Linje 2: Boks 2 (høyre) → Boks 3 (venstre)
+                drawLConnector(connectors[1], cards[1], cards[2], 'left-down', containerRect);
+
+                // Linje 3: Boks 3 (venstre) → Boks 4 (høyre)
+                drawLConnector(connectors[2], cards[2], cards[3], 'right-down', containerRect);
+            }
+
+            function drawLConnector(svg, fromCard, toCard, direction, containerRect) {
+                const fromRect = fromCard.getBoundingClientRect();
+                const toRect = toCard.getBoundingClientRect();
+
+                let startX, startY, cornerX, cornerY, endX, endY;
+
+                // Startpunkt: fra kanten av fromCard, midt vertikalt
+                startY = fromRect.top + fromRect.height / 2 - containerRect.top;
+
+                // Sluttpunkt: toppen av toCard, midt horisontalt
+                endX = toRect.left + toRect.width / 2 - containerRect.left;
+                endY = toRect.top - containerRect.top;
+
+                if (direction === 'right-down') {
+                    startX = fromRect.right - containerRect.left;
+                } else {
+                    startX = fromRect.left - containerRect.left;
+                }
+
+                // Hjørnet er der vi svinger
+                cornerX = endX;
+                cornerY = startY;
+
+                // Sett SVG størrelse
+                svg.setAttribute('viewBox', `0 0 ${containerRect.width} ${containerRect.height}`);
+                svg.style.width = '100%';
+                svg.style.height = '100%';
+
+                // Tegn L-formet linje med avrundet hjørne
+                const radius = 16;
+                const goingRight = cornerX > startX;
+
+                // Beregn hvor kurven starter og slutter
+                let arcStartX, arcEndY;
+                if (goingRight) {
+                    arcStartX = cornerX - radius;
+                } else {
+                    arcStartX = cornerX + radius;
+                }
+                arcEndY = cornerY + radius;
+
+                svg.innerHTML = `
+                    <path d="M ${startX} ${startY} L ${arcStartX} ${cornerY} Q ${cornerX} ${cornerY} ${cornerX} ${arcEndY} L ${endX} ${endY}"
+                          stroke="#9CA3AF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                `;
+            }
+
+            // Kjør når siden er lastet og ved resize
+            document.addEventListener('DOMContentLoaded', function() {
+                setTimeout(drawProcessConnectors, 100);
+            });
+            window.addEventListener('load', drawProcessConnectors);
+            window.addEventListener('resize', drawProcessConnectors);
+            </script>
+        </section>
+
+        <!-- Prosess -->
+        <section class="section section--alt" id="prosess">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-overline">Prosess</span>
+                    <h2>Fra ide til lansering</h2>
+                    <p class="section-subtitle">Vi gjør det enkelt å få en moderne nettside.</p>
+                </header>
+
+                <div class="process-grid">
+                    <div class="process-step">
+                        <span class="process-step__number">01</span>
+                        <h3>Samtale</h3>
+                        <p>Vi starter med en uforpliktende prat om dine mål, ønsker og utfordringer.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-step__number">02</span>
+                        <h3>Strategi & Design</h3>
+                        <p>Vi lager en plan og designer nettsiden basert på det vi har lært om bedriften din.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-step__number">03</span>
+                        <h3>Utvikling</h3>
+                        <p>Vi bygger nettsiden med fokus på hastighet, SEO og brukervennlighet.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-step__number">04</span>
+                        <h3>Lansering</h3>
+                        <p>Vi lanserer sammen og sørger for at alt fungerer perfekt.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Garanti -->
+        <section class="section section--alt" id="garanti">
+            <div class="container">
+                <div class="garanti-boks">
+                    <div class="garanti-icon">
+                        <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M9 12l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <span class="garanti-overline">Vårt løfte til deg</span>
+                    <h2>Fornøyd – hvis ikke, koster det ingenting</h2>
+                    <p>Vi tror så sterkt på det vi leverer at vi tilbyr en enkel garanti: Er du ikke 100 % fornøyd med designforslaget, betaler du ikke en krone. Ingen skjulte kostnader, ingen forpliktelser.</p>
+                    <ul class="garanti-liste garanti-liste--icons">
+                        <li>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                            <span>Gratis designforslag</span>
+                        </li>
+                        <li>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M8 12h8"/>
+                            </svg>
+                            <span>Ingen binding</span>
+                        </li>
+                        <li>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            <span>Full åpenhet</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Om oss -->
+        <section class="section" id="om-oss">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="images/team.jpg" alt="Teamet hos BBMedia i et møte" class="about-image__photo">
+                    </div>
+                    <div class="about-content">
+                        <span class="section-overline">Om oss</span>
+                        <h2>Mer enn bare piksler</h2>
+                        <p>Vi tror at en god nettside handler om mer enn bare pent design. Den skal løse et problem, bygge tillit og hjelpe bedriften din å vokse.</p>
+                        <p>Derfor starter vi alltid med å forstå hvem kundene dine er og hva de trenger. Først da begynner vi å designe.</p>
+                        <p class="about-signature">— BBMedia</p>
+                        <a href="om-oss.html" class="about-link">
+                            Les mer om oss
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio / Referanser -->
+        <section class="section references-section" id="portfolio">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-overline">Våre prosjekter</span>
+                    <h2>Stolt av arbeidet vi har levert</h2>
+                </header>
+
+                <div class="references-list">
+                    <!-- Referanse 1: Tekst venstre, mockup høyre -->
+                    <article class="reference-item">
+                        <div class="reference-content">
+                            <h3 class="reference-title">Eksempel bedrift Malerservice AS</h3>
+                            <span class="reference-concept">Konsept: Malerfirma i Romerike</span>
+                            <div class="reference-divider"></div>
+                            <p class="reference-subtitle">Hvorfor dette designet fungerer:</p>
+                            <ul class="reference-list">
+                                <li>Hero med profesjonelt bilde bygger umiddelbar tillit og viser kvaliteten i arbeidet</li>
+                                <li>Statistikk-seksjon (200+ kunder, 5+ års erfaring) gir sosial bevisføring</li>
+                                <li>Tydelige CTA-knapper "Få gratis befaring" senker terskelen for kontakt</li>
+                                <li>Varm, profesjonell fargepalett med mørkeblå og gull signaliserer kvalitet</li>
+                            </ul>
+                            <span class="reference-date">Designet i januar 2025</span>
+                        </div>
+                        <div class="reference-mockup">
+                            <div class="browser-frame">
+                                <div class="browser-header">
+                                    <span class="browser-dot browser-dot--red"></span>
+                                    <span class="browser-dot browser-dot--yellow"></span>
+                                    <span class="browser-dot browser-dot--green"></span>
+                                    <div class="browser-url">nordiskmalerservice.no</div>
+                                </div>
+                                <div class="browser-content">
+                                    <img src="images/nordisk-malerservice.png" alt="Eksempel bedrift Malerservice AS landingsside" class="browser-screenshot">
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Referanse 2: Mockup venstre, tekst høyre -->
+                    <article class="reference-item reference-item--reverse">
+                        <div class="reference-content">
+                            <h3 class="reference-title">Eksempel bedrift Møtebooking AS</h3>
+                            <span class="reference-concept">Konsept: B2B møtebooking-tjeneste</span>
+                            <div class="reference-divider"></div>
+                            <p class="reference-subtitle">Hvorfor dette designet fungerer:</p>
+                            <ul class="reference-list">
+                                <li>Kalender-visning i hero-seksjonen viser resultater i sanntid – bygger umiddelbar tillit</li>
+                                <li>Bransje-kategorier lar besøkende raskt identifisere seg og øker relevans</li>
+                                <li>Tydelig CTA "Se om du kvalifiserer" skaper eksklusivitet og filtrerer leads</li>
+                                <li>Mørk seksjon bryter opp siden og fremhever bransje-segmentering</li>
+                            </ul>
+                            <span class="reference-date">Designet i desember 2024</span>
+                        </div>
+                        <div class="reference-mockup">
+                            <div class="browser-frame">
+                                <div class="browser-header">
+                                    <span class="browser-dot browser-dot--red"></span>
+                                    <span class="browser-dot browser-dot--yellow"></span>
+                                    <span class="browser-dot browser-dot--green"></span>
+                                    <div class="browser-url">motemaskinen.no</div>
+                                </div>
+                                <div class="browser-content">
+                                    <img src="images/motemaskinen.png" alt="Eksempel bedrift Møtebooking AS landingsside" class="browser-screenshot">
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Referanse 3: Tekst venstre, mockup høyre -->
+                    <article class="reference-item">
+                        <div class="reference-content">
+                            <blockquote class="reference-quote">"89% økning i organisk trafikk på 4 uker"</blockquote>
+                            <a href="#" class="reference-company">Oslo Tannklinikk</a>
+                            <div class="reference-divider"></div>
+                            <p class="reference-description">Komplett redesign med SEO-fokus. Fra utdatert til moderne på rekordtid. Vi implementerte lokal SEO-strategi og forbedret brukeropplevelsen for å øke bookinger.</p>
+                            <span class="reference-date">November 2024</span>
+                            <div class="reference-rating">
+                                <span class="reference-author">Dr. Anders Berg</span>
+                                <span class="reference-stars">★★★★★</span>
+                            </div>
+                        </div>
+                        <div class="reference-mockup">
+                            <div class="browser-frame">
+                                <div class="browser-header">
+                                    <span class="browser-dot browser-dot--red"></span>
+                                    <span class="browser-dot browser-dot--yellow"></span>
+                                    <span class="browser-dot browser-dot--green"></span>
+                                    <div class="browser-url">oslotannklinikk.no</div>
+                                </div>
+                                <div class="browser-content">
+                                    <div class="browser-placeholder browser-placeholder--alt">
+                                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                                            <path d="M21 15l-5-5L5 21"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kunnskap Section -->
+        <section class="knowledge-section-home" id="kunnskap">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-overline">Ressurser</span>
+                    <h2>Kunnskap som gir resultater</h2>
+                    <p class="section-subtitle">Alt du trenger å vite om nettsider, webdesign og digital vekst.</p>
+                </header>
+
+                <div class="knowledge-grid">
+                    <!-- Guide 1: Hvorfor trenger du en nettside -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Grunnleggende</span>
+                        <h3 class="knowledge-card__title">Hvorfor trenger bedriften din en nettside?</h3>
+                        <p class="knowledge-card__excerpt">I 2025 søker 97% av forbrukere på nett før de kjøper. Uten en nettside er du usynlig for de fleste potensielle kunder.</p>
+                        <div class="knowledge-card__content">
+                            <h4>Din digitale butikkvindu</h4>
+                            <p>Nettsiden din er ofte det første inntrykket kunder får av bedriften din. Den jobber for deg 24/7, 365 dager i året – også når du sover.</p>
+
+                            <h4>Troverdighet og tillit</h4>
+                            <p>75% av forbrukere vurderer en bedrifts troverdighet basert på nettsidens design. En profesjonell nettside signaliserer at du tar bedriften din på alvor.</p>
+
+                            <h4>Kontroll over merkevaren</h4>
+                            <p>På sosiale medier eier du ikke plattformen. På din egen nettside har du full kontroll over hvordan bedriften presenteres.</p>
+
+                            <h4>Konkurransefortrinn</h4>
+                            <p>Mange små bedrifter har fortsatt ikke nettside. Ved å investere i en profesjonell nettside, skiller du deg ut fra konkurrentene.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 2: Hva er god webdesign -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M3 9h18"/>
+                                <path d="M9 21V9"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Webdesign</span>
+                        <h3 class="knowledge-card__title">Hva er god webdesign?</h3>
+                        <p class="knowledge-card__excerpt">God webdesign handler ikke om å se fin ut. Det handler om å hjelpe besøkende nå målet sitt – og deg ditt.</p>
+                        <div class="knowledge-card__content">
+                            <h4>Brukervennlighet først</h4>
+                            <p>En god nettside er enkel å navigere. Besøkende skal finne det de leter etter på sekunder, ikke minutter.</p>
+
+                            <h4>Mobiloptimalisering</h4>
+                            <p>Over 60% av nettrafikk kommer fra mobil. Hvis nettsiden din ikke fungerer på mobil, mister du flertallet av potensielle kunder.</p>
+
+                            <h4>Hastighet betyr alt</h4>
+                            <p>53% av besøkende forlater en side som tar mer enn 3 sekunder å laste. Hver ekstra sekund koster deg kunder.</p>
+
+                            <h4>Tydelig hierarki</h4>
+                            <p>God design guider øyet. Det viktigste skal være mest synlig, og besøkende skal intuitivt forstå hva de skal gjøre.</p>
+
+                            <h4>Konsistent merkevare</h4>
+                            <p>Farger, fonter og bilder skal henge sammen og forsterke identiteten til bedriften din.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 3: SEO grunnleggende -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">SEO</span>
+                        <h3 class="knowledge-card__title">SEO: Bli funnet på Google</h3>
+                        <p class="knowledge-card__excerpt">Søkemotoroptimalisering (SEO) handler om å gjøre nettsiden din synlig for de som aktivt søker etter det du tilbyr.</p>
+                        <div class="knowledge-card__content">
+                            <h4>Hva er SEO?</h4>
+                            <p>SEO står for Search Engine Optimization. Det er teknikker som hjelper Google forstå hva nettsiden din handler om, slik at du dukker opp når folk søker.</p>
+
+                            <h4>Lokal SEO for norske bedrifter</h4>
+                            <p>Hvis du har en lokal bedrift, er lokal SEO gull verdt. "Tannlege Oslo" eller "elektriker Drammen" – slik søker kundene dine.</p>
+
+                            <h4>Innhold er konge</h4>
+                            <p>Google elsker relevant, nyttig innhold. Jo bedre du svarer på spørsmål folk stiller, jo høyere rangerer du.</p>
+
+                            <h4>Teknisk SEO</h4>
+                            <p>Hastighet, mobilvennlighet og sikkerhet (HTTPS) er faktorer Google vurderer. En treg, utdatert side straffes.</p>
+
+                            <h4>Det tar tid</h4>
+                            <p>SEO er ikke en quick fix. Det tar typisk 3-6 måneder før du ser resultater, men effekten varer lenge.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 4: Konvertering -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 20V10"/>
+                                <path d="M18 20V4"/>
+                                <path d="M6 20v-4"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Konvertering</span>
+                        <h3 class="knowledge-card__title">Fra besøkende til kunder</h3>
+                        <p class="knowledge-card__excerpt">Trafikk er verdiløst hvis besøkende ikke blir til kunder. Lær hvordan du optimaliserer for konvertering.</p>
+                        <div class="knowledge-card__content">
+                            <h4>Hva er konverteringsrate?</h4>
+                            <p>Konverteringsrate er prosenten av besøkende som gjør det du vil – kjøper, booker, ringer eller fyller ut et skjema.</p>
+
+                            <h4>Tydelige handlingsknapper (CTA)</h4>
+                            <p>"Kontakt oss", "Få tilbud", "Book time" – tydelige knapper som skiller seg ut øker sjansen for at folk klikker.</p>
+
+                            <h4>Fjern friksjon</h4>
+                            <p>Lange skjemaer, forvirrende navigasjon og trege sider dreper konvertering. Gjør det så enkelt som mulig.</p>
+
+                            <h4>Bygg tillit</h4>
+                            <p>Anmeldelser, kundelogoer og garantier reduserer risikoen for kunden og øker sjansen for konvertering.</p>
+
+                            <h4>Test og forbedre</h4>
+                            <p>Små endringer kan gi store resultater. Test ulike overskrifter, knapper og bilder for å finne hva som fungerer best.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 5: Førsteinntrykk -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Psykologi</span>
+                        <h3 class="knowledge-card__title">Du har 3 sekunder</h3>
+                        <p class="knowledge-card__excerpt">Besøkende bestemmer seg på sekunder. Slik sikrer du at førsteinntrykket treffer.</p>
+                        <div class="knowledge-card__content">
+                            <h4>Det kritiske øyeblikket</h4>
+                            <p>Studier viser at det tar bare 0.05 sekunder for besøkende å danne et inntrykk av nettsiden din. De neste 3 sekundene avgjør om de blir eller går.</p>
+
+                            <h4>Over folden</h4>
+                            <p>Det besøkende ser uten å scrolle må fange oppmerksomheten. En sterk overskrift, relevant bilde og tydelig CTA.</p>
+
+                            <h4>Visuell hierarki</h4>
+                            <p>Øyet trekkes mot store elementer først. Bruk størrelse, farge og plassering strategisk.</p>
+
+                            <h4>Mindre er mer</h4>
+                            <p>En rotete side forvirrer. Hvitt rom gir pusterom og gjør innholdet lettere å fordøye.</p>
+
+                            <h4>Profesjonelle bilder</h4>
+                            <p>Dårlige bilder ødelegger selv det beste designet. Invester i kvalitetsbilder som representerer merkevaren din.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 6: Kostnader -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Økonomi</span>
+                        <h3 class="knowledge-card__title">Hva koster en nettside?</h3>
+                        <p class="knowledge-card__excerpt">Fra gratis til hundretusener. Forstå hva som påvirker prisen og hva du faktisk trenger.</p>
+                        <div class="knowledge-card__content">
+                            <h4>DIY vs. profesjonell</h4>
+                            <p>Wix og Squarespace er rimelige, men begrensede. En profesjonelt designet side koster mer, men gir bedre resultater.</p>
+
+                            <h4>Hva påvirker prisen?</h4>
+                            <p>Antall sider, kompleksitet, skreddersøm og funksjonalitet. En enkel landingsside koster mindre enn en nettbutikk.</p>
+
+                            <h4>Løpende kostnader</h4>
+                            <p>Domene, hosting og vedlikehold er årlige kostnader. Regn med 1000-5000 kr per år for en enkel side.</p>
+
+                            <h4>ROI – avkastning på investering</h4>
+                            <p>Spørsmålet er ikke hva nettsiden koster, men hva den gir tilbake. Én ny kunde kan dekke hele investeringen.</p>
+
+                            <h4>Vårt råd</h4>
+                            <p>Start med det du trenger, ikke det du vil ha. En god, enkel side er bedre enn en komplisert side som aldri blir ferdig.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+                </div>
+
+                <!-- Interactive Guide Link -->
+                <div class="knowledge-cta-card">
+                    <div class="knowledge-cta-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5"/>
+                        </svg>
+                    </div>
+                    <div class="knowledge-cta-content">
+                        <h3>Vil du se prinsippene i praksis?</h3>
+                        <p>Utforsk vår interaktive guide der du selv kan teste hvordan førsteinntrykk, fargevalg og typografi påvirker oppfatningen av en nettside.</p>
+                        <a href="innsikt.html" class="knowledge-cta-btn">
+                            Opplev webdesign som virker
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section" id="kontakt">
+            <div class="container">
+                <h2>Klar for en nettside som faktisk leverer?</h2>
+                <p>Book en uforpliktende samtale, så finner vi ut om vi er rett match.</p>
+                <a href="#" class="cta-section__btn">Start en samtale</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <span class="logo__text">BBMedia</span>
+                    </a>
+                    <p>Webdesignbyrå i Oslo. Vi hjelper bedrifter med å få nettsider som driver vekst.</p>
+                </div>
+
+                <div class="footer__nav">
+                    <h4>Navigasjon</h4>
+                    <nav>
+                        <a href="#tjenester">Tjenester</a>
+                        <a href="#portfolio">Portfolio</a>
+                        <a href="innsikt.html">Kunnskap</a>
+                        <a href="#om-oss">Om oss</a>
+                        <a href="#kontakt">Kontakt</a>
+                    </nav>
+                </div>
+
+                <div class="footer__contact">
+                    <h4>Kontakt</h4>
+                    <a href="mailto:hei@birgerskoglund.no">hei@birgerskoglund.no</a>
+                    <a href="tel:+4712345678">+47 123 45 678</a>
+                </div>
+
+                <div class="footer__social">
+                    <h4>Følg oss</h4>
+                    <div class="footer__social-links">
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2024 BBMedia. Alle rettigheter reservert.</p>
+                <a href="personvern.html" class="footer__privacy-link">Personvern</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Form Popup -->
+    <div id="contact-popup" class="popup hidden">
+        <div class="popup-overlay" data-close-popup></div>
+        <div class="popup-content contact-popup-content contact-popup-content--two-col">
+            <button class="popup-close-btn" data-close-popup aria-label="Lukk">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+
+            <!-- Skjema-visning -->
+            <div id="popup-form-view" class="contact-popup__grid">
+                <!-- Venstre side: Skjema -->
+                <div class="contact-popup__left">
+                    <div class="contact-popup__header">
+                        <h2>Få et gratis designforslag</h2>
+                        <p>Fyll inn informasjonen under, så hører du fra oss innen 24 timer.</p>
+                    </div>
+
+                    <form id="contact-popup-form" class="contact-popup__form">
+                        <div class="form-group">
+                            <label for="popup-website">Nettside-URL (valgfritt)</label>
+                            <input type="text" id="popup-website" name="website" placeholder="www.dinside.no">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="popup-email">E-post *</label>
+                            <input type="email" id="popup-email" name="email" placeholder="din@epost.no" required>
+                        </div>
+
+                        <div class="form-group form-group--full">
+                            <label for="popup-message">Hva ønsker du hjelp med? (valgfritt)</label>
+                            <textarea id="popup-message" name="message" rows="4" placeholder="Fortell oss litt om hva du ser etter – ny side, redesign, spesifikke ønsker..."></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-popup__submit">
+                            Send forespørsel →
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Høyre side: Book møte -->
+                <div class="contact-popup__right">
+                    <div class="contact-popup__meeting">
+                        <div class="contact-popup__meeting-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                                <circle cx="12" cy="16" r="2"/>
+                            </svg>
+                        </div>
+                        <h3>Foretrekker en prat først?</h3>
+                        <p>Noen foretrekker å snakke gjennom prosjektet før de sender inn. Book et kort møte så tar vi en uforpliktende prat om hva du trenger.</p>
+                        <a href="#kontakt" class="contact-popup__meeting-btn" data-close-popup>
+                            Book et møte →
+                        </a>
+
+                        <div class="contact-popup__divider"></div>
+
+                        <div class="contact-popup__direct">
+                            <span class="contact-popup__direct-label">Eller ta kontakt direkte:</span>
+                            <a href="mailto:hei@bbmedia.no" class="contact-popup__direct-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                                hei@bbmedia.no
+                            </a>
+                            <a href="tel:+4741391282" class="contact-popup__direct-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                                +47 413 91 282
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bekreftelse-visning (skjult som standard) -->
+            <div id="popup-success-view" class="hidden">
+                <div class="contact-popup__success">
+                    <div class="success-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h2>Takk for din forespørsel!</h2>
+                    <p>Vi ser på nettsiden din og sender deg et forslag innen 24 timer.</p>
+                    <button type="button" class="contact-popup__submit" data-close-popup>
+                        Lukk
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Popup -->
+    <div id="success-popup" class="popup hidden">
+        <div class="popup-overlay"></div>
+        <div class="popup-content popup-content--wide">
+            <div class="popup-grid">
+                <!-- Left Column -->
+                <div class="popup-left">
+                    <div class="popup-icon popup-icon--animated">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Takk for din forespørsel!</h3>
+                    <p>Du hører fra oss innen 24 timer.</p>
+                </div>
+                <!-- Right Column -->
+                <div class="popup-right">
+                    <h4>Hva skjer nå?</h4>
+                    <div class="popup-timeline">
+                        <div class="popup-step">
+                            <div class="popup-step__content">
+                                <span class="popup-step__number">01</span>
+                                <h5 class="popup-step__title">Designforslag i innboksen</h5>
+                                <p class="popup-step__intro">Innen 24 timer får du en e-post med:</p>
+                                <ul class="popup-step__list">
+                                    <li>Bilder av hvordan nettsiden kan se ut</li>
+                                    <li>En lenke der du kan klikke rundt og teste</li>
+                                    <li>Våre tanker om hva som kan forbedres</li>
+                                </ul>
+                            </div>
+                            <!-- Steg 1: Mini Gmail-innboks -->
+                            <div class="popup-step__mockup mockup-inbox">
+                                <div class="mockup-inbox__header">
+                                    <span class="mockup-inbox__dot"></span>
+                                    <span class="mockup-inbox__dot"></span>
+                                    <span class="mockup-inbox__dot"></span>
+                                </div>
+                                <div class="mockup-inbox__row mockup-inbox__row--unread">
+                                    <span class="mockup-inbox__unread-dot"></span>
+                                    <span class="mockup-inbox__sender">BBMedia</span>
+                                    <span class="mockup-inbox__subject">Ditt designforslag er klart</span>
+                                </div>
+                                <div class="mockup-inbox__row mockup-inbox__row--read">
+                                    <span class="mockup-inbox__sender">Google</span>
+                                    <span class="mockup-inbox__subject">Sikkerhetsvarsling</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="popup-step">
+                            <div class="popup-step__content">
+                                <span class="popup-step__number">02</span>
+                                <h5 class="popup-step__title">Du gir tilbakemelding</h5>
+                                <ul class="popup-step__list">
+                                    <li>Svar direkte på e-posten</li>
+                                    <li>Si hva du liker og hva du vil endre</li>
+                                    <li>Still spørsmål – vi svarer raskt</li>
+                                </ul>
+                            </div>
+                            <!-- Steg 2: Mini e-post-svar -->
+                            <div class="popup-step__mockup mockup-reply">
+                                <div class="mockup-reply__to">Til: BBMedia</div>
+                                <div class="mockup-reply__text">Ser bra ut! Kan vi endre<span class="mockup-reply__cursor"></span></div>
+                            </div>
+                        </div>
+                        <div class="popup-step">
+                            <div class="popup-step__content">
+                                <span class="popup-step__number">03</span>
+                                <h5 class="popup-step__title">Vi justerer til det er perfekt</h5>
+                                <ul class="popup-step__list">
+                                    <li>Vi oppdaterer basert på dine ønsker</li>
+                                    <li>Ny versjon sendes til deg</li>
+                                    <li>Gjenta til du er 100% fornøyd</li>
+                                </ul>
+                            </div>
+                            <!-- Steg 3: Før/etter sammenligning -->
+                            <div class="popup-step__mockup mockup-compare">
+                                <div class="mockup-compare__before">
+                                    <div class="mockup-mini-site mockup-mini-site--before">
+                                        <div class="mockup-mini-site__bar"></div>
+                                        <div class="mockup-mini-site__block"></div>
+                                        <div class="mockup-mini-site__block mockup-mini-site__block--small"></div>
+                                    </div>
+                                </div>
+                                <span class="mockup-compare__arrow">→</span>
+                                <div class="mockup-compare__after">
+                                    <div class="mockup-mini-site mockup-mini-site--after">
+                                        <div class="mockup-mini-site__bar mockup-mini-site__bar--accent"></div>
+                                        <div class="mockup-mini-site__block mockup-mini-site__block--accent"></div>
+                                        <div class="mockup-mini-site__block mockup-mini-site__block--small"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="popup-step">
+                            <div class="popup-step__content">
+                                <span class="popup-step__number">04</span>
+                                <h5 class="popup-step__title">Lansering + 60 dagers garanti</h5>
+                                <ul class="popup-step__list">
+                                    <li>Vi setter opp alt teknisk for deg</li>
+                                    <li>Du tester nettsiden i 60 dager</li>
+                                    <li>Betaler kun hvis du er fornøyd</li>
+                                </ul>
+                            </div>
+                            <!-- Steg 4: Mini browser med live-badge -->
+                            <div class="popup-step__mockup mockup-browser">
+                                <div class="mockup-browser__header">
+                                    <span class="mockup-browser__dot mockup-browser__dot--red"></span>
+                                    <span class="mockup-browser__dot mockup-browser__dot--yellow"></span>
+                                    <span class="mockup-browser__dot mockup-browser__dot--green"></span>
+                                    <div class="mockup-browser__url">dinbedrift.no</div>
+                                </div>
+                                <div class="mockup-browser__content">
+                                    <span class="mockup-browser__live-badge">Live ✓</span>
+                                </div>
+                                <div class="mockup-browser__confetti">
+                                    <span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="popup-close">
+                Jeg gleder meg!
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script>
+        // Knowledge card toggle functionality
+        document.querySelectorAll('.knowledge-card__toggle').forEach(button => {
+            button.addEventListener('click', function() {
+                const card = this.closest('.knowledge-card');
+                const content = card.querySelector('.knowledge-card__content');
+                const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+                this.setAttribute('aria-expanded', !isExpanded);
+                card.classList.toggle('expanded');
+
+                const toggleText = this.querySelector('.toggle-text');
+                toggleText.textContent = isExpanded ? 'Les mer' : 'Lukk';
+            });
+        });
+    </script>
+</body>
+</html>

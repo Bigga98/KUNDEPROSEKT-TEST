@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Webdesign-tjenester for lokale bedrifter. Redesign, nye nettsider og SEO-bevaring. Fast pris, ingen overraskelser.">
+    <title>Tjenester | BBMedia - Webdesignbyrå i Oslo</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Inter:wght@400;500;600&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=gambetta@400,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css?v=4">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="index.html" class="logo">
+            <span class="logo__text">BBMedia</span>
+        </a>
+
+        <nav class="nav" id="nav">
+            <a href="index.html">Hjem</a>
+            <a href="tjenester.html" class="active">Tjenester</a>
+            <a href="innsikt.html">Kunnskap</a>
+            <a href="om-oss.html">Om oss</a>
+        </nav>
+
+        <a href="index.html#kontakt" class="header-cta">Ta kontakt</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Åpne meny">
+            <span class="menu-toggle__bar"></span>
+            <span class="menu-toggle__bar"></span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu__nav">
+            <a href="index.html" class="mobile-menu__link">Hjem</a>
+            <a href="tjenester.html" class="mobile-menu__link">Tjenester</a>
+            <a href="index.html#portfolio" class="mobile-menu__link">Portfolio</a>
+            <a href="innsikt.html" class="mobile-menu__link">Kunnskap</a>
+            <a href="om-oss.html" class="mobile-menu__link">Om oss</a>
+            <a href="index.html#kontakt" class="mobile-menu__cta">Ta kontakt</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="tjenester-hero">
+            <div class="container">
+                <span class="tjenester-overline">Tjenester</span>
+                <h1>Nettsider som bygger tillit <span class="tjenester-hero-accent">– ikke bare ser fine ut.</span></h1>
+                <p class="tjenester-intro">Vi lager nettsider for lokale bedrifter som vil bli tatt seriøst. Enten du trenger en helt ny side, eller vil oppgradere den du har uten å miste Google-plasseringen din.</p>
+            </div>
+        </section>
+
+        <!-- Tjenester Cards -->
+        <section class="tjenester-cards">
+            <div class="container">
+                <div class="tjenester-grid">
+                    <!-- Redesign -->
+                    <div class="tjeneste-card">
+                        <div class="tjeneste-card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                            </svg>
+                        </div>
+                        <span class="tjeneste-card__label">For deg som har en utdatert nettside</span>
+                        <h3>Redesign</h3>
+                        <p>Nettsiden din fungerer kanskje, men den reflekterer ikke kvaliteten du leverer. Vi bygger den opp på nytt med moderne design, raskere lasting og en struktur som faktisk konverterer besøkende til kunder.</p>
+                        <div class="tjeneste-card__footer">
+                            <span class="tjeneste-card__tag">Passer for: Bedrifter med eksisterende nettside som ser utdatert ut eller ikke fungerer på mobil.</span>
+                        </div>
+                    </div>
+
+                    <!-- Ny nettside -->
+                    <div class="tjeneste-card">
+                        <div class="tjeneste-card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="12" y1="8" x2="12" y2="16"/>
+                                <line x1="8" y1="12" x2="16" y2="12"/>
+                            </svg>
+                        </div>
+                        <span class="tjeneste-card__label">For deg som starter fra null</span>
+                        <h3>Ny nettside</h3>
+                        <p>Du trenger ikke en "hjemmeside" – du trenger et salgsverktøy. Vi bygger nettsider som gir riktig førsteinntrykk, viser frem det du gjør, og gjør det enkelt for kunder å ta kontakt.</p>
+                        <div class="tjeneste-card__footer">
+                            <span class="tjeneste-card__tag">Passer for: Nye bedrifter, eller etablerte bedrifter som aldri har hatt en skikkelig nettside.</span>
+                        </div>
+                    </div>
+
+                    <!-- SEO-bevaring -->
+                    <div class="tjeneste-card">
+                        <div class="tjeneste-card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                                <path d="M11 8v6M8 11h6"/>
+                            </svg>
+                        </div>
+                        <span class="tjeneste-card__label">For deg som er redd for å miste Google-trafikken</span>
+                        <h3>SEO-bevaring</h3>
+                        <p>De fleste webdesignere ødelegger SEO-en din ved redesign. Vi gjør det motsatte – med redirect-mapping, innholdskontinuitet og teknisk SEO-sjekk sørger vi for at du beholder plasseringen du har brukt år på å bygge opp.</p>
+                        <div class="tjeneste-card__footer">
+                            <span class="tjeneste-card__tag">Passer for: Bedrifter som allerede får kunder fra Google og ikke vil risikere å miste dem.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bransjer Section -->
+        <section class="bransjer-section">
+            <div class="bransjer-container">
+                <div class="bransjer-header">
+                    <span class="bransjer-eyebrow">Vårt fokus</span>
+                    <h2>Bransjer vi forstår</h2>
+                    <p class="bransjer-intro">Vi spesialiserer oss på lokale tjenesteytere. Folk som er gode på jobben sin, men som ikke har tid til å lure på nettsider.</p>
+                </div>
+
+                <div class="bransjer-grid">
+                    <div class="bransje-card">
+                        <div class="bransje-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </div>
+                        <h3>Elektrikere</h3>
+                        <p>Bookinger rett i kalenderen. Ingen flere telefoner mens du står i et sikringsskap.</p>
+                    </div>
+
+                    <div class="bransje-card">
+                        <div class="bransje-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 6h.01M6 12h.01M6 18h.01M3 6a3 3 0 1 0 6 0 3 3 0 0 0-6 0M3 12a3 3 0 1 0 6 0 3 3 0 0 0-6 0M3 18a3 3 0 1 0 6 0 3 3 0 0 0-6 0M12 6h9M12 12h9M12 18h9"/>
+                            </svg>
+                        </div>
+                        <h3>Rørleggere</h3>
+                        <p>Akutt-tjenester trenger nettsider som laster raskt og viser telefonnummeret umiddelbart.</p>
+                    </div>
+
+                    <div class="bransje-card">
+                        <div class="bransje-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </div>
+                        <h3>Frisører og skjønnhet</h3>
+                        <p>Online booking, galleri med arbeider, og en side som matcher stilen din.</p>
+                    </div>
+
+                    <div class="bransje-card">
+                        <div class="bransje-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                <polyline points="9 22 9 12 15 12 15 22"/>
+                            </svg>
+                        </div>
+                        <h3>Byggmestere og håndverkere</h3>
+                        <p>Vis fram prosjektene dine. La bildene gjøre salget.</p>
+                    </div>
+
+                    <div class="bransje-card">
+                        <div class="bransje-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                        <h3>Fysioterapeuter og helse</h3>
+                        <p>Timebestilling, tjenesteoversikt og den tilliten pasientene trenger.</p>
+                    </div>
+
+                    <div class="bransje-card">
+                        <div class="bransje-card__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                        </div>
+                        <h3>Renhold og vedlikehold</h3>
+                        <p>Klare priser, enkelt å ta kontakt, profesjonelt førsteinntrykk.</p>
+                    </div>
+                </div>
+
+                <div class="bransjer-cta">
+                    <p>Jobber du i en annen bransje? <a href="index.html#kontakt">Vi tar gjerne en prat.</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prosess Section -->
+        <section class="tjenester-prosess">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-overline">Prosess</span>
+                    <h2>Hvordan vi jobber</h2>
+                </header>
+
+                <div class="prosess-timeline">
+                    <div class="prosess-step">
+                        <div class="prosess-step__number">1</div>
+                        <h4>Samtale</h4>
+                        <p>Vi starter med en kort prat om bedriften din, hvem kundene dine er, og hva nettsiden skal oppnå.</p>
+                    </div>
+                    <div class="prosess-step">
+                        <div class="prosess-step__number">2</div>
+                        <h4>Forslag</h4>
+                        <p>Du får et konkret forslag med skisser, tidsplan og pris – ingen overraskelser.</p>
+                    </div>
+                    <div class="prosess-step">
+                        <div class="prosess-step__number">3</div>
+                        <h4>Bygging</h4>
+                        <p>Vi bygger siden mens du følger med. Du får se fremgangen og gi tilbakemelding underveis.</p>
+                    </div>
+                    <div class="prosess-step">
+                        <div class="prosess-step__number">4</div>
+                        <h4>Lansering</h4>
+                        <p>Når alt er klart, lanserer vi – med opplæring så du kan gjøre enkle endringer selv.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pris Section -->
+        <section class="tjenester-pris">
+            <div class="container">
+                <div class="pris-content">
+                    <h2>Hva koster det?</h2>
+                    <p>Prisen avhenger av kompleksiteten. En enkel bedriftsside starter fra <strong>15.000 kr</strong>. Større prosjekter med flere sider, booking-systemer eller nettbutikk-funksjonalitet koster mer.</p>
+                    <p>Vi gir alltid en fast pris før vi starter – aldri timepris som løper.</p>
+                    <a href="index.html#kontakt" class="btn btn-primary">Ta kontakt for et uforpliktende prisforslag</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="tjenester-cta">
+            <div class="container">
+                <h2>Klar for en nettside du faktisk er stolt av?</h2>
+                <a href="index.html#kontakt" class="btn btn-primary btn-large">Ta kontakt</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">
+                        <span class="logo__text">BBMedia</span>
+                    </a>
+                    <p>Webdesignbyrå i Oslo. Vi hjelper bedrifter med å få nettsider som driver vekst.</p>
+                </div>
+
+                <div class="footer__nav">
+                    <h4>Navigasjon</h4>
+                    <nav>
+                        <a href="tjenester.html">Tjenester</a>
+                        <a href="index.html#portfolio">Portfolio</a>
+                        <a href="innsikt.html">Kunnskap</a>
+                        <a href="om-oss.html">Om oss</a>
+                        <a href="index.html#kontakt">Kontakt</a>
+                    </nav>
+                </div>
+
+                <div class="footer__contact">
+                    <h4>Kontakt</h4>
+                    <a href="mailto:hei@birgerskoglund.no">hei@birgerskoglund.no</a>
+                    <a href="tel:+4712345678">+47 123 45 678</a>
+                </div>
+
+                <div class="footer__social">
+                    <h4>Følg oss</h4>
+                    <div class="footer__social-links">
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2024 BBMedia. Alle rettigheter reservert.</p>
+                <a href="personvern.html" class="footer__privacy-link">Personvern</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

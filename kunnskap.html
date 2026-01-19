@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lær hvorfor en god nettside er avgjørende for din bedrift. Guider om webdesign, SEO, konvertering og mer.">
+    <title>Kunnskap | BBMedia</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <a href="index.html" class="logo">
+            <span class="logo__text">BBMedia</span>
+        </a>
+
+        <nav class="nav" id="nav">
+            <a href="index.html">Hjem</a>
+            <a href="tjenester.html">Tjenester</a>
+            <a href="innsikt.html" class="active">Kunnskap</a>
+            <a href="om-oss.html">Om oss</a>
+        </nav>
+
+        <a href="index.html#kontakt" class="header-cta">Ta kontakt</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Åpne meny">
+            <span class="menu-toggle__bar"></span>
+            <span class="menu-toggle__bar"></span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu__nav">
+            <a href="index.html" class="mobile-menu__link">Hjem</a>
+            <a href="index.html#tjenester" class="mobile-menu__link">Tjenester</a>
+            <a href="index.html#portfolio" class="mobile-menu__link">Portfolio</a>
+            <a href="innsikt.html" class="mobile-menu__link active">Kunnskap</a>
+            <a href="om-oss.html" class="mobile-menu__link">Om oss</a>
+            <a href="index.html#kontakt" class="mobile-menu__cta">Ta kontakt</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="knowledge-hero">
+            <div class="container">
+                <span class="section-overline">Ressurser</span>
+                <h1>Kunnskap som gir resultater</h1>
+                <p class="knowledge-hero__subtitle">Alt du trenger å vite om nettsider, webdesign og digital vekst. Praktiske guider skrevet for norske bedrifter.</p>
+            </div>
+        </section>
+
+        <!-- Knowledge Grid -->
+        <section class="knowledge-section">
+            <div class="container">
+                <div class="knowledge-grid">
+                    <!-- Guide 1: Hvorfor trenger du en nettside -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Grunnleggende</span>
+                        <h2 class="knowledge-card__title">Hvorfor trenger bedriften din en nettside?</h2>
+                        <p class="knowledge-card__excerpt">I 2025 søker 97% av forbrukere på nett før de kjøper. Uten en nettside er du usynlig for de fleste potensielle kunder.</p>
+                        <div class="knowledge-card__content">
+                            <h3>Din digitale butikkvindu</h3>
+                            <p>Nettsiden din er ofte det første inntrykket kunder får av bedriften din. Den jobber for deg 24/7, 365 dager i året – også når du sover.</p>
+
+                            <h3>Troverdighet og tillit</h3>
+                            <p>75% av forbrukere vurderer en bedrifts troverdighet basert på nettsidens design. En profesjonell nettside signaliserer at du tar bedriften din på alvor.</p>
+
+                            <h3>Kontroll over merkevaren</h3>
+                            <p>På sosiale medier eier du ikke plattformen. På din egen nettside har du full kontroll over hvordan bedriften presenteres.</p>
+
+                            <h3>Konkurransefortrinn</h3>
+                            <p>Mange små bedrifter har fortsatt ikke nettside. Ved å investere i en profesjonell nettside, skiller du deg ut fra konkurrentene.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 2: Hva er god webdesign -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M3 9h18"/>
+                                <path d="M9 21V9"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Webdesign</span>
+                        <h2 class="knowledge-card__title">Hva er god webdesign?</h2>
+                        <p class="knowledge-card__excerpt">God webdesign handler ikke om å se fin ut. Det handler om å hjelpe besøkende nå målet sitt – og deg ditt.</p>
+                        <div class="knowledge-card__content">
+                            <h3>Brukervennlighet først</h3>
+                            <p>En god nettside er enkel å navigere. Besøkende skal finne det de leter etter på sekunder, ikke minutter.</p>
+
+                            <h3>Mobiloptimalisering</h3>
+                            <p>Over 60% av nettrafikk kommer fra mobil. Hvis nettsiden din ikke fungerer på mobil, mister du flertallet av potensielle kunder.</p>
+
+                            <h3>Hastighet betyr alt</h3>
+                            <p>53% av besøkende forlater en side som tar mer enn 3 sekunder å laste. Hver ekstra sekund koster deg kunder.</p>
+
+                            <h3>Tydelig hierarki</h3>
+                            <p>God design guider øyet. Det viktigste skal være mest synlig, og besøkende skal intuitivt forstå hva de skal gjøre.</p>
+
+                            <h3>Konsistent merkevare</h3>
+                            <p>Farger, fonter og bilder skal henge sammen og forsterke identiteten til bedriften din.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 3: SEO grunnleggende -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">SEO</span>
+                        <h2 class="knowledge-card__title">SEO: Bli funnet på Google</h2>
+                        <p class="knowledge-card__excerpt">Søkemotoroptimalisering (SEO) handler om å gjøre nettsiden din synlig for de som aktivt søker etter det du tilbyr.</p>
+                        <div class="knowledge-card__content">
+                            <h3>Hva er SEO?</h3>
+                            <p>SEO står for Search Engine Optimization. Det er teknikker som hjelper Google forstå hva nettsiden din handler om, slik at du dukker opp når folk søker.</p>
+
+                            <h3>Lokal SEO for norske bedrifter</h3>
+                            <p>Hvis du har en lokal bedrift, er lokal SEO gull verdt. "Tannlege Oslo" eller "elektriker Drammen" – slik søker kundene dine.</p>
+
+                            <h3>Innhold er konge</h3>
+                            <p>Google elsker relevant, nyttig innhold. Jo bedre du svarer på spørsmål folk stiller, jo høyere rangerer du.</p>
+
+                            <h3>Teknisk SEO</h3>
+                            <p>Hastighet, mobilvennlighet og sikkerhet (HTTPS) er faktorer Google vurderer. En treg, utdatert side straffes.</p>
+
+                            <h3>Det tar tid</h3>
+                            <p>SEO er ikke en quick fix. Det tar typisk 3-6 måneder før du ser resultater, men effekten varer lenge.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 4: Konvertering -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 20V10"/>
+                                <path d="M18 20V4"/>
+                                <path d="M6 20v-4"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Konvertering</span>
+                        <h2 class="knowledge-card__title">Fra besøkende til kunder</h2>
+                        <p class="knowledge-card__excerpt">Trafikk er verdiløst hvis besøkende ikke blir til kunder. Lær hvordan du optimaliserer for konvertering.</p>
+                        <div class="knowledge-card__content">
+                            <h3>Hva er konverteringsrate?</h3>
+                            <p>Konverteringsrate er prosenten av besøkende som gjør det du vil – kjøper, booker, ringer eller fyller ut et skjema.</p>
+
+                            <h3>Tydelige handlingsknapper (CTA)</h3>
+                            <p>"Kontakt oss", "Få tilbud", "Book time" – tydelige knapper som skiller seg ut øker sjansen for at folk klikker.</p>
+
+                            <h3>Fjern friksjon</h3>
+                            <p>Lange skjemaer, forvirrende navigasjon og trege sider dreper konvertering. Gjør det så enkelt som mulig.</p>
+
+                            <h3>Bygg tillit</h3>
+                            <p>Anmeldelser, kundelogoer og garantier reduserer risikoen for kunden og øker sjansen for konvertering.</p>
+
+                            <h3>Test og forbedre</h3>
+                            <p>Små endringer kan gi store resultater. Test ulike overskrifter, knapper og bilder for å finne hva som fungerer best.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 5: Førsteinntrykk -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Psykologi</span>
+                        <h2 class="knowledge-card__title">Du har 3 sekunder</h2>
+                        <p class="knowledge-card__excerpt">Besøkende bestemmer seg på sekunder. Slik sikrer du at førsteinntrykket treffer.</p>
+                        <div class="knowledge-card__content">
+                            <h3>Det kritiske øyeblikket</h3>
+                            <p>Studier viser at det tar bare 0.05 sekunder for besøkende å danne et inntrykk av nettsiden din. De neste 3 sekundene avgjør om de blir eller går.</p>
+
+                            <h3>Over folden</h3>
+                            <p>Det besøkende ser uten å scrolle må fange oppmerksomheten. En sterk overskrift, relevant bilde og tydelig CTA.</p>
+
+                            <h3>Visuell hierarki</h3>
+                            <p>Øyet trekkes mot store elementer først. Bruk størrelse, farge og plassering strategisk.</p>
+
+                            <h3>Mindre er mer</h3>
+                            <p>En rotete side forvirrer. Hvitt rom gir pusterom og gjør innholdet lettere å fordøye.</p>
+
+                            <h3>Profesjonelle bilder</h3>
+                            <p>Dårlige bilder ødelegger selv det beste designet. Invester i kvalitetsbilder som representerer merkevaren din.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+
+                    <!-- Guide 6: Kostnader -->
+                    <article class="knowledge-card">
+                        <div class="knowledge-card__icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+                        <span class="knowledge-card__category">Økonomi</span>
+                        <h2 class="knowledge-card__title">Hva koster en nettside?</h2>
+                        <p class="knowledge-card__excerpt">Fra gratis til hundretusener. Forstå hva som påvirker prisen og hva du faktisk trenger.</p>
+                        <div class="knowledge-card__content">
+                            <h3>DIY vs. profesjonell</h3>
+                            <p>Wix og Squarespace er rimelige, men begrensede. En profesjonelt designet side koster mer, men gir bedre resultater.</p>
+
+                            <h3>Hva påvirker prisen?</h3>
+                            <p>Antall sider, kompleksitet, skreddersøm og funksjonalitet. En enkel landingsside koster mindre enn en nettbutikk.</p>
+
+                            <h3>Løpende kostnader</h3>
+                            <p>Domene, hosting og vedlikehold er årlige kostnader. Regn med 1000-5000 kr per år for en enkel side.</p>
+
+                            <h3>ROI – avkastning på investering</h3>
+                            <p>Spørsmålet er ikke hva nettsiden koster, men hva den gir tilbake. Én ny kunde kan dekke hele investeringen.</p>
+
+                            <h3>Vårt råd</h3>
+                            <p>Start med det du trenger, ikke det du vil ha. En god, enkel side er bedre enn en komplisert side som aldri blir ferdig.</p>
+                        </div>
+                        <button class="knowledge-card__toggle" aria-expanded="false">
+                            <span class="toggle-text">Les mer</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9l6 6 6-6"/>
+                            </svg>
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Guide Link -->
+        <section class="knowledge-cta-section">
+            <div class="container">
+                <div class="knowledge-cta-card">
+                    <div class="knowledge-cta-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5"/>
+                        </svg>
+                    </div>
+                    <div class="knowledge-cta-content">
+                        <h3>Vil du se prinsippene i praksis?</h3>
+                        <p>Utforsk vår interaktive guide der du selv kan teste hvordan førsteinntrykk, fargevalg og typografi påvirker oppfatningen av en nettside.</p>
+                        <a href="innsikt.html" class="knowledge-cta-btn">
+                            Opplev webdesign som virker
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Klar for en nettside som leverer?</h2>
+                <p>Vi lager et gratis designforslag basert på din bedrift – helt uforpliktende.</p>
+                <a href="index.html#hero" class="cta-section__btn">Få ditt gratis forslag</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo__text">BBMedia</span>
+                    </a>
+                    <p>Moderne nettsider som driver vekst for norske bedrifter.</p>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Sider</h4>
+                    <ul>
+                        <li><a href="index.html#tjenester">Tjenester</a></li>
+                        <li><a href="index.html#portfolio">Portfolio</a></li>
+                        <li><a href="innsikt.html">Kunnskap</a></li>
+                        <li><a href="index.html#om-oss">Om oss</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Ressurser</h4>
+                    <ul>
+                        <li><a href="ny-nettside.html">Ny nettside</a></li>
+                        <li><a href="personvern.html">Personvern</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__contact">
+                    <h4>Kontakt</h4>
+                    <p>
+                        <a href="mailto:birbra.bb@gmail.com">birbra.bb@gmail.com</a>
+                    </p>
+                    <p>Oslo, Norge</p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2024 BBMedia. Alle rettigheter reservert.</p>
+                <a href="personvern.html" class="footer__privacy-link">Personvern</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script>
+        // Knowledge card toggle functionality
+        document.querySelectorAll('.knowledge-card__toggle').forEach(button => {
+            button.addEventListener('click', function() {
+                const card = this.closest('.knowledge-card');
+                const content = card.querySelector('.knowledge-card__content');
+                const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+                this.setAttribute('aria-expanded', !isExpanded);
+                card.classList.toggle('expanded');
+
+                const toggleText = this.querySelector('.toggle-text');
+                toggleText.textContent = isExpanded ? 'Les mer' : 'Lukk';
+            });
+        });
+    </script>
+</body>
+</html>

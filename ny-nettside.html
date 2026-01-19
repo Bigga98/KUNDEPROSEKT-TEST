@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fortell oss om bedriften din, og vi lager et gratis designforslag til nettsiden din.">
+    <title>Ny nettside | BBMedia</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header header--simple" id="header">
+        <a href="index.html" class="logo">
+            <span class="logo__text">BBMedia</span>
+        </a>
+    </header>
+
+    <main>
+        <!-- New Website Form Section -->
+        <section class="new-site-section">
+            <div class="new-site-container">
+                <div class="new-site-content">
+                    <h1 class="new-site-headline">Fortell oss om bedriften din</h1>
+                    <p class="new-site-subtitle">Vi lager et designforslag basert på det du forteller oss – gratis og uforpliktende.</p>
+
+                    <form id="new-site-form" class="new-site-form">
+                        <div class="form-group">
+                            <label for="company-name" class="form-label">Bedriftsnavn</label>
+                            <input type="text" id="company-name" name="company_name" class="form-input" placeholder="Bedriftens navn" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service" class="form-label">Hva tilbyr dere?</label>
+                            <input type="text" id="service" name="service" class="form-input" placeholder="F.eks. tannlege, elektriker, kafé, advokat..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="goal" class="form-label">Hva er målet med nettsiden?</label>
+                            <select id="goal" name="goal" class="form-select" required>
+                                <option value="" disabled selected>Velg et alternativ</option>
+                                <option value="henvendelser">Få flere henvendelser</option>
+                                <option value="selge">Selge produkter</option>
+                                <option value="informere">Informere kunder</option>
+                                <option value="troverdighet">Bygge troverdighet</option>
+                                <option value="annet">Annet</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">E-postadresse</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="din@epost.no" required>
+                        </div>
+
+                        <button type="submit" class="new-site-submit">
+                            Få ditt gratis forslag
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+
+                        <p class="privacy-note">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                            Vi deler aldri informasjonen din
+                        </p>
+
+                        <p class="form-alt-link">
+                            Har du allerede nettside? <a href="index.html">Gå tilbake</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Popup -->
+    <div id="success-popup" class="popup hidden">
+        <div class="popup-overlay"></div>
+        <div class="popup-content popup-content--wide">
+            <div class="popup-grid">
+                <!-- Left Column -->
+                <div class="popup-left">
+                    <div class="popup-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                    </div>
+                    <h3>Takk for din forespørsel!</h3>
+                    <p>Du hører fra oss innen 24 timer.</p>
+                </div>
+                <!-- Right Column -->
+                <div class="popup-right">
+                    <h4>Hva skjer nå?</h4>
+                    <div class="popup-timeline">
+                        <div class="popup-step">
+                            <div class="popup-step__content">
+                                <span class="popup-step__number">01</span>
+                                <h5 class="popup-step__title">Designforslag i innboksen</h5>
+                                <p class="popup-step__intro">Innen 24 timer får du en e-post med:</p>
+                                <ul class="popup-step__list">
+                                    <li>Bilder av hvordan nettsiden kan se ut</li>
+                                    <li>En lenke der du kan klikke rundt og teste</li>
+                                    <li>Våre tanker om hva som kan forbedres</li>
+                                </ul>
+                            </div>
+                            <!-- Steg 1: Mini Gmail-innboks -->
+                            <div class="popup-step__mockup mockup-inbox">
+                                <div class="mockup-inbox__header">
+                                    <span class="mockup-inbox__dot"></span>
+                                    <span class="mockup-inbox__dot"></span>
+                                    <span class="mockup-inbox__dot"></span>
+                                </div>
+                                <div class="mockup-inbox__row mockup-inbox__row--unread">
+                                    <span class="mockup-inbox__unread-dot"></span>
+                                    <span class="mockup-inbox__sender">BBMedia</span>
+                                    <span class="mockup-inbox__subject">Ditt designforslag er klart</span>
+                                </div>
+                                <div class="mockup-inbox__row mockup-inbox__row--read">
+                                    <span class="mockup-inbox__sender">Google</span>
+                                    <span class="mockup-inbox__subject">Sikkerhetsvarsling</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="popup-step">
+                            <div class="popup-step__content">
+                                <span class="popup-step__number">02</span>
+                                <h5 class="popup-step__title">Du gir tilbakemelding</h5>
+                                <ul class="popup-step__list">
+                                    <li>Svar direkte på e-posten</li>
+                                    <li>Si hva du liker og hva du vil endre</li>
+                                    <li>Still spørsmål – vi svarer raskt</li>
+                                </ul>
+                            </div>
+                            <!-- Steg 2: Mini e-post-svar -->
+                            <div class="popup-step__mockup mockup-reply">
+                                <div class="mockup-reply__to">Til: BBMedia</div>
+                                <div class="mockup-reply__text">Ser bra ut! Kan vi endre<span class="mockup-reply__cursor"></span></div>
+                            </div>
+                        </div>
+                        <div class="popup-step">
+                            <div class="popup-step__content">
+                                <span class="popup-step__number">03</span>
+                                <h5 class="popup-step__title">Vi justerer til du er fornøyd</h5>
+                                <ul class="popup-step__list">
+                                    <li>Vi oppdaterer basert på dine ønsker</li>
+                                    <li>Ny versjon sendes til deg</li>
+                                    <li>Gjenta til du er 100% fornøyd</li>
+                                </ul>
+                            </div>
+                            <!-- Steg 3: Før/etter sammenligning -->
+                            <div class="popup-step__mockup mockup-compare">
+                                <div class="mockup-compare__before">
+                                    <div class="mockup-mini-site mockup-mini-site--before">
+                                        <div class="mockup-mini-site__bar"></div>
+                                        <div class="mockup-mini-site__block"></div>
+                                        <div class="mockup-mini-site__block mockup-mini-site__block--small"></div>
+                                    </div>
+                                </div>
+                                <span class="mockup-compare__arrow">→</span>
+                                <div class="mockup-compare__after">
+                                    <div class="mockup-mini-site mockup-mini-site--after">
+                                        <div class="mockup-mini-site__bar mockup-mini-site__bar--accent"></div>
+                                        <div class="mockup-mini-site__block mockup-mini-site__block--accent"></div>
+                                        <div class="mockup-mini-site__block mockup-mini-site__block--small"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="popup-step">
+                            <div class="popup-step__content">
+                                <span class="popup-step__number">04</span>
+                                <h5 class="popup-step__title">Lansering + 60 dagers garanti</h5>
+                                <ul class="popup-step__list">
+                                    <li>Vi setter opp alt teknisk for deg</li>
+                                    <li>Du tester nettsiden i 60 dager</li>
+                                    <li>Betaler kun hvis du er fornøyd</li>
+                                </ul>
+                            </div>
+                            <!-- Steg 4: Mini browser med live-badge -->
+                            <div class="popup-step__mockup mockup-browser">
+                                <div class="mockup-browser__header">
+                                    <span class="mockup-browser__dot mockup-browser__dot--red"></span>
+                                    <span class="mockup-browser__dot mockup-browser__dot--yellow"></span>
+                                    <span class="mockup-browser__dot mockup-browser__dot--green"></span>
+                                    <div class="mockup-browser__url">dinbedrift.no</div>
+                                </div>
+                                <div class="mockup-browser__content">
+                                    <span class="mockup-browser__live-badge">Live ✓</span>
+                                </div>
+                                <div class="mockup-browser__confetti">
+                                    <span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="popup-close">
+                Jeg gleder meg!
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
